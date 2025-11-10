@@ -2,10 +2,7 @@
 github加速神器，解决github打不开、用户头像无法加载、releases无法上传下载、git-clone、git-pull、git-push失败等问题。
 
 ### 1 程序下载
-* [github-release](https://github.com/dotnetcore/fastgithub/releases)
-* Q群1 [307306673](https://qm.qq.com/cgi-bin/qm/qr?k=cx_MgEIvoo1EMkrKg5tXz8vMdtPap3Rw&jump_from=webapi) [已满]
-* Q群2 [742376932](https://qm.qq.com/cgi-bin/qm/qr?k=6BBJ1nrJwe1o1E4-NJfwSOP-C4sMGc4q&jump_from=webapi)
-* Q群3 [597131950](https://jq.qq.com/?_wv=1027&k=1YpGW564)
+* [github](https://github.com/KevinLiXyz/fastgithub_win-x64.git)
   
 ### 2 部署方式
 #### 2.1 windows-x64桌面
@@ -57,3 +54,4 @@ FastGithub为每台不同的主机生成自颁发CA证书，保存在cacert文�
 ### 6 合法性说明
 《国际联网暂行规定》第六条规定：“计算机信息网络直接进行国际联网，必须使用邮电部国家公用电信网提供的国际出入口信道。任何单位和个人不得自行建立或者使用其他信道进行国际联网。”
 FastGithub本地代理使用的都是“公用电信网提供的国际出入口信道”，从国外Github服务器到国内用户电脑上FastGithub程序的流量，使用的是正常流量通道，其间未对流量进行任何额外加密（仅有网页原有的TLS加密，区别于VPN的流量加密），而FastGithub获取到网页数据之后发生的整个代理过程完全在国内，不再适用国际互联网相关之规定。
+
