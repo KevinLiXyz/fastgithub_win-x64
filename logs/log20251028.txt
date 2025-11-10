@@ -1,0 +1,173 @@
+2025-10-28T20:49:14.7260345+08:00 [INF]
+FastGithub.HttpServer
+已监听https://localhost:444，https反向代理服务启动完成
+
+2025-10-28T20:49:14.9145190+08:00 [INF]
+FastGithub.HttpServer
+已监听http://localhost:81，http反向代理服务启动完成
+
+2025-10-28T20:49:14.9216840+08:00 [INF]
+FastGithub.HttpServer
+已监听ssh://localhost:22，github的ssh反向代理服务启动完成
+
+2025-10-28T20:49:14.9252371+08:00 [INF]
+FastGithub.HttpServer
+已监听git://localhost:9418，github的git反向代理服务启动完成
+
+2025-10-28T20:49:15.1606830+08:00 [INF]
+FastGithub.AppHostedService
+FastGithub启动完成，当前版本为v2.1.4，访问 https://github.com/dotnetcore/fastgithub 关注新版本
+
+2025-10-28T20:49:15.7165750+08:00 [INF]
+FastGithub.PacketIntercept.Tcp.HttpInterceptor
+127.0.0.1:80 <=> 127.0.0.1:81
+
+2025-10-28T20:49:15.8766529+08:00 [INF]
+FastGithub.PacketIntercept.Tcp.HttpsInterceptor
+127.0.0.1:443 <=> 127.0.0.1:444
+
+2025-10-28T20:49:16.0111462+08:00 [INF]
+FastGithub.PacketIntercept.Tcp.HttpInterceptor
+::1:80 <=> ::1:81
+
+2025-10-28T20:49:16.0129527+08:00 [INF]
+FastGithub.PacketIntercept.Tcp.HttpsInterceptor
+::1:443 <=> ::1:444
+
+2025-10-28T20:49:17.3681154+08:00 [INF]
+FastGithub.PacketIntercept.Dns.DnsInterceptor
+raw.githubusercontent.com->127.0.0.1
+
+2025-10-28T20:49:30.6703873+08:00 [WRN]
+FastGithub.DomainResolve.DnsClient
+secure.gravatar.com@8.8.8.8:53->Unable to read data from the transport connection: 远程主机强迫关闭了一个现有的连接。.
+
+2025-10-28T20:49:47.4080808+08:00 [WRN]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://raw.githubusercontent.com/DNSCrypt/dnscrypt-resolvers/master/v3/public-resolvers.md responded 200 in 28593.1471 ms
+System.Threading.Tasks.TaskCanceledException: The operation was canceled.
+System.IO.IOException: The read operation failed, see inner exception.
+System.ObjectDisposedException: Cannot access a disposed object.
+Object name: 'System.Net.Sockets.NetworkStream'.
+
+
+2025-10-28T20:50:04.6697857+08:00 [WRN]
+FastGithub.DomainResolve.DnsClient
+az700632.vo.msecnd.net@119.29.29.29:53->Unable to read data from the transport connection: 远程主机强迫关闭了一个现有的连接。.
+
+2025-10-28T20:50:05.0976855+08:00 [INF]
+FastGithub.DomainResolve.DomainResolver
+az700632.vo.msecnd.net:443->[95.100.171.140, 95.100.171.133, 23.49.104.58]
+
+2025-10-28T20:50:09.7385514+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://raw.githubusercontent.com/DNSCrypt/dnscrypt-resolvers/master/v3/relays.md responded 200 in 19897.588 ms
+
+2025-10-28T20:50:09.9373174+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://raw.githubusercontent.com/DNSCrypt/dnscrypt-resolvers/master/v3/relays.md.minisig responded 200 in 194.3734 ms
+
+2025-10-28T20:50:21.5938740+08:00 [INF]
+FastGithub.DomainResolve.DomainResolver
+api.nuget.org:443->[23.101.10.141]
+
+2025-10-28T20:50:31.8691865+08:00 [WRN]
+FastGithub.DomainResolve.DnsClient
+ewlistener.fp.wan.azure.com@119.29.29.29:53->Unable to read data from the transport connection: 远程主机强迫关闭了一个现有的连接。.
+
+2025-10-28T20:50:32.2529117+08:00 [INF]
+FastGithub.DomainResolve.DomainResolver
+ewlistener.fp.wan.azure.com:443->[40.77.38.2]
+
+2025-10-28T20:50:34.2497051+08:00 [WRN]
+FastGithub.DomainResolve.DnsClient
+github.com@119.29.29.29:53->Unable to read data from the transport connection: 远程主机强迫关闭了一个现有的连接。.
+
+2025-10-28T20:50:34.5674386+08:00 [INF]
+FastGithub.DomainResolve.DomainResolver
+github.com:443->[20.205.243.166, 140.82.121.3]
+
+2025-10-28T20:50:41.3949878+08:00 [WRN]
+FastGithub.DomainResolve.DnsClient
+marketplace.visualstudio.com@119.29.29.29:53->Unable to read data from the transport connection: 远程主机强迫关闭了一个现有的连接。.
+
+2025-10-28T20:50:41.5688287+08:00 [INF]
+FastGithub.DomainResolve.DomainResolver
+marketplace.visualstudio.com:443->[150.171.73.16, 150.171.74.16]
+
+2025-10-28T20:50:57.0906731+08:00 [WRN]
+FastGithub.DomainResolve.DnsClient
+codeload.github.com@119.29.29.29:53->Unable to read data from the transport connection: 远程主机强迫关闭了一个现有的连接。.
+
+2025-10-28T20:50:57.2729265+08:00 [INF]
+FastGithub.DomainResolve.DomainResolver
+codeload.github.com:443->[20.205.243.165]
+
+2025-10-28T20:51:10.8134950+08:00 [WRN]
+FastGithub.DomainResolve.DnsClient
+private-user-images.githubusercontent.com@119.29.29.29:53->Unable to read data from the transport connection: 远程主机强迫关闭了一个现有的连接。.
+
+2025-10-28T20:51:12.1099858+08:00 [INF]
+FastGithub.DomainResolve.DomainResolver
+private-user-images.githubusercontent.com:443->[185.199.111.133, 185.199.110.133, 185.199.109.133]
+
+2025-10-28T20:51:24.0926612+08:00 [WRN]
+FastGithub.DomainResolve.DnsClient
+api.github.com@119.29.29.29:53->Unable to read data from the transport connection: 远程主机强迫关闭了一个现有的连接。.
+
+2025-10-28T20:51:25.2879735+08:00 [INF]
+FastGithub.DomainResolve.DomainResolver
+api.github.com:443->[140.82.121.6, 20.205.243.168]
+
+2025-10-28T20:51:27.1446837+08:00 [WRN]
+FastGithub.DomainResolve.DnsClient
+collector.github.com@119.29.29.29:53->Unable to read data from the transport connection: 远程主机强迫关闭了一个现有的连接。.
+
+2025-10-28T20:51:27.4545810+08:00 [INF]
+FastGithub.DomainResolve.DomainResolver
+collector.github.com:443->[140.82.114.22, 140.82.113.21, 140.82.113.22]
+
+2025-10-28T20:51:34.4163158+08:00 [WRN]
+FastGithub.DomainResolve.DnsClient
+objects-origin.githubusercontent.com@119.29.29.29:53->Unable to read data from the transport connection: 远程主机强迫关闭了一个现有的连接。.
+
+2025-10-28T20:51:35.1546389+08:00 [INF]
+FastGithub.DomainResolve.DomainResolver
+objects-origin.githubusercontent.com:443->[140.82.112.21, 140.82.114.22]
+
+2025-10-28T20:51:37.6979812+08:00 [WRN]
+FastGithub.DomainResolve.DnsClient
+update.code.visualstudio.com@119.29.29.29:53->Unable to read data from the transport connection: 远程主机强迫关闭了一个现有的连接。.
+
+2025-10-28T20:51:37.8686293+08:00 [INF]
+FastGithub.DomainResolve.DomainResolver
+update.code.visualstudio.com:443->[13.107.213.35, 13.107.226.50, 13.107.246.50]
+
+2025-10-28T20:51:42.5894164+08:00 [WRN]
+FastGithub.DomainResolve.DnsClient
+westus-0.in.applicationinsights.azure.com@119.29.29.29:53->Unable to read data from the transport connection: 远程主机强迫关闭了一个现有的连接。.
+
+2025-10-28T20:51:43.8879604+08:00 [INF]
+FastGithub.DomainResolve.DomainResolver
+westus-0.in.applicationinsights.azure.com:443->[20.189.172.33, 20.189.172.76]
+
+2025-10-28T20:51:50.3558713+08:00 [WRN]
+FastGithub.DomainResolve.DnsClient
+avatars.githubusercontent.com@119.29.29.29:53->Unable to read data from the transport connection: 远程主机强迫关闭了一个现有的连接。.
+
+2025-10-28T20:51:50.4444745+08:00 [INF]
+FastGithub.DomainResolve.DomainResolver
+avatars.githubusercontent.com:443->[185.199.111.133, 185.199.110.133, 185.199.109.133]
+
+2025-10-28T20:51:56.4999909+08:00 [WRN]
+FastGithub.DomainResolve.DnsClient
+github.githubassets.com@119.29.29.29:53->Unable to read data from the transport connection: 远程主机强迫关闭了一个现有的连接。.
+
+2025-10-28T20:52:01.6599341+08:00 [INF]
+FastGithub.DomainResolve.DomainResolver
+github.githubassets.com:443->[185.199.108.154, 185.199.110.154, 185.199.109.154]
+
+2025-10-28T20:52:03.0275007+08:00 [INF]
+FastGithub.AppHostedService
+正在主动关闭，因为父进程已退出
+

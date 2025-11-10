@@ -1,0 +1,434 @@
+2025-10-17T16:54:51.1192252+08:00 [INF]
+FastGithub.HttpServer
+已监听https://localhost:443，https反向代理服务启动完成
+
+2025-10-17T16:54:51.3824475+08:00 [INF]
+FastGithub.HttpServer
+已监听http://localhost:80，http反向代理服务启动完成
+
+2025-10-17T16:54:51.3971914+08:00 [INF]
+FastGithub.HttpServer
+已监听ssh://localhost:22，github的ssh反向代理服务启动完成
+
+2025-10-17T16:54:51.4005452+08:00 [INF]
+FastGithub.HttpServer
+已监听git://localhost:9418，github的git反向代理服务启动完成
+
+2025-10-17T16:54:51.6529188+08:00 [INF]
+FastGithub.AppHostedService
+FastGithub启动完成，当前版本为v2.1.4，访问 https://github.com/dotnetcore/fastgithub 关注新版本
+
+2025-10-17T16:54:59.2147483+08:00 [INF]
+FastGithub.PacketIntercept.Dns.DnsInterceptor
+raw.githubusercontent.com->127.0.0.1
+
+2025-10-17T16:55:12.1128196+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://raw.githubusercontent.com/DNSCrypt/dnscrypt-resolvers/master/v3/relays.md responded 200 in 11674.8683 ms
+
+2025-10-17T16:55:42.1756355+08:00 [WRN]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://raw.githubusercontent.com/DNSCrypt/dnscrypt-resolvers/master/v3/relays.md.minisig responded 502 in 30051.4398 ms
+System.Threading.Tasks.TaskCanceledException: A task was canceled.
+
+
+2025-10-17T16:55:48.2676492+08:00 [INF]
+FastGithub.PacketIntercept.Dns.DnsInterceptor
+release-assets.githubusercontent.com->127.0.0.1
+
+2025-10-17T16:55:48.3049147+08:00 [INF]
+FastGithub.PacketIntercept.Dns.DnsInterceptor
+release-assets.githubusercontent.com->::1
+
+2025-10-17T16:56:24.9254268+08:00 [WRN]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://release-assets.githubusercontent.com/github-production-release-asset/658928958/d5b43216-85f3-4071-860d-1fe6ffdd6107 responded 206 in 33809.3964 ms
+System.Threading.Tasks.TaskCanceledException: The operation was canceled.
+System.IO.IOException: Unable to read data from the transport connection: 由于线程退出或应用程序请求，已中止 I/O 操作。.
+System.Net.Sockets.SocketException: 由于线程退出或应用程序请求，已中止 I/O 操作。
+
+
+2025-10-17T16:57:27.2597635+08:00 [WRN]
+FastGithub.DomainResolve.DnsClient
+api.github.com@119.29.29.29:53->Unable to read data from the transport connection: 远程主机强迫关闭了一个现有的连接。.
+
+2025-10-17T16:57:27.4853813+08:00 [INF]
+FastGithub.DomainResolve.DomainResolver
+api.github.com:443->[20.205.243.168]
+
+2025-10-17T16:58:06.0327442+08:00 [WRN]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://release-assets.githubusercontent.com/github-production-release-asset/658928958/d5b43216-85f3-4071-860d-1fe6ffdd6107 responded 206 in 134947.9708 ms
+System.Threading.Tasks.TaskCanceledException: The operation was canceled.
+System.IO.IOException: Unable to read data from the transport connection: 由于线程退出或应用程序请求，已中止 I/O 操作。.
+System.Net.Sockets.SocketException: 由于线程退出或应用程序请求，已中止 I/O 操作。
+
+
+2025-10-17T16:58:10.7928077+08:00 [INF]
+FastGithub.DomainResolve.DomainResolver
+github.com:443->[20.205.243.166, 140.82.121.4]
+
+2025-10-17T16:58:31.2956427+08:00 [WRN]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://release-assets.githubusercontent.com/github-production-release-asset/658928958/d5b43216-85f3-4071-860d-1fe6ffdd6107 responded 200 in 162063.222 ms
+System.Threading.Tasks.TaskCanceledException: The operation was canceled.
+System.IO.IOException: Unable to read data from the transport connection: 由于线程退出或应用程序请求，已中止 I/O 操作。.
+System.Net.Sockets.SocketException: 由于线程退出或应用程序请求，已中止 I/O 操作。
+
+
+2025-10-17T16:58:58.3456746+08:00 [INF]
+FastGithub.PacketIntercept.Dns.DnsInterceptor
+api.github.com->127.0.0.1
+
+2025-10-17T16:58:59.5249335+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://api.github.com/copilot_internal/user responded 200 in 814.5764 ms
+
+2025-10-17T16:58:59.6357225+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://api.github.com/copilot_internal/v2/token responded 200 in 925.4517 ms
+
+2025-10-17T16:58:59.7417817+08:00 [INF]
+FastGithub.PacketIntercept.Dns.DnsInterceptor
+westus-0.in.applicationinsights.azure.com->127.0.0.1
+
+2025-10-17T16:59:03.4400002+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://api.github.com/copilot_internal/user responded 200 in 439.8111 ms
+
+2025-10-17T16:59:03.5507028+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://api.github.com/copilot_internal/v2/token responded 200 in 550.6411 ms
+
+2025-10-17T16:59:03.6076107+08:00 [INF]
+FastGithub.PacketIntercept.Dns.DnsInterceptor
+copilot-telemetry.githubusercontent.com->127.0.0.1
+
+2025-10-17T16:59:05.7311628+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://copilot-telemetry.githubusercontent.com/telemetry responded 200 in 1290.0624 ms
+
+2025-10-17T16:59:07.0821420+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://westus-0.in.applicationinsights.azure.com/v2.1/track responded 200 in 5282.5325 ms
+
+2025-10-17T16:59:07.2312668+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://westus-0.in.applicationinsights.azure.com/v2.1/track responded 200 in 4239.2026 ms
+
+2025-10-17T16:59:07.2622073+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://westus-0.in.applicationinsights.azure.com/v2.1/track responded 200 in 3585.4968 ms
+
+2025-10-17T16:59:07.3553425+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://westus-0.in.applicationinsights.azure.com/v2.1/track responded 200 in 4371.0657 ms
+
+2025-10-17T16:59:07.4188273+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://westus-0.in.applicationinsights.azure.com/v2.1/track responded 200 in 3741.4482 ms
+
+2025-10-17T16:59:26.4367067+08:00 [INF]
+FastGithub.PacketIntercept.Dns.DnsInterceptor
+github.com->127.0.0.1
+
+2025-10-17T16:59:29.5386860+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+HEAD https://github.com/ollama/ollama/releases/download/v0.12.6/OllamaSetup.exe responded 302 in 1878.0827 ms
+
+2025-10-17T16:59:29.5552728+08:00 [INF]
+FastGithub.PacketIntercept.Dns.DnsInterceptor
+release-assets.githubusercontent.com->127.0.0.1
+
+2025-10-17T16:59:30.0511393+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+HEAD https://release-assets.githubusercontent.com/github-production-release-asset/658928958/d5b43216-85f3-4071-860d-1fe6ffdd6107 responded 200 in 487.0497 ms
+
+2025-10-17T16:59:30.1557586+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://github.com/ollama/ollama/releases/download/v0.12.6/OllamaSetup.exe responded 302 in 100.294 ms
+
+2025-10-17T17:00:23.7007536+08:00 [WRN]
+FastGithub.DomainResolve.DnsClient
+az700632.vo.msecnd.net@119.29.29.29:53->Unable to read data from the transport connection: 远程主机强迫关闭了一个现有的连接。.
+
+2025-10-17T17:00:23.9852013+08:00 [INF]
+FastGithub.DomainResolve.DomainResolver
+az700632.vo.msecnd.net:443->[23.54.155.171, 23.54.155.166, 23.206.188.206]
+
+2025-10-17T17:00:27.2492787+08:00 [WRN]
+FastGithub.DomainResolve.DnsClient
+login.live.com@119.29.29.29:53->Unable to read data from the transport connection: 远程主机强迫关闭了一个现有的连接。.
+
+2025-10-17T17:00:30.6199903+08:00 [INF]
+FastGithub.DomainResolve.DomainResolver
+login.live.com:443->[20.190.148.162, 40.126.35.151, 20.190.163.19]
+
+2025-10-17T17:00:53.0527671+08:00 [WRN]
+FastGithub.DomainResolve.DnsClient
+ewlistener.fp.wan.azure.com@119.29.29.29:53->由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。
+
+2025-10-17T17:00:53.7241705+08:00 [INF]
+FastGithub.DomainResolve.DomainResolver
+ewlistener.fp.wan.azure.com:443->[40.77.38.2]
+
+2025-10-17T17:00:55.6691993+08:00 [WRN]
+FastGithub.DomainResolve.DnsClient
+update.code.visualstudio.com@119.29.29.29:53->Unable to read data from the transport connection: 远程主机强迫关闭了一个现有的连接。.
+
+2025-10-17T17:00:55.8539922+08:00 [INF]
+FastGithub.DomainResolve.DomainResolver
+update.code.visualstudio.com:443->[13.107.213.50, 13.107.246.50, 13.107.226.70]
+
+2025-10-17T17:01:06.0285940+08:00 [WRN]
+FastGithub.DomainResolve.DnsClient
+github.githubassets.com@119.29.29.29:53->Unexpected end of stream
+
+2025-10-17T17:01:07.2611296+08:00 [INF]
+FastGithub.DomainResolve.DomainResolver
+github.githubassets.com:443->[185.199.111.154, 185.199.109.154, 185.199.110.154]
+
+2025-10-17T17:01:30.3647331+08:00 [WRN]
+FastGithub.DomainResolve.DnsClient
+education.github.com@119.29.29.29:53->由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。
+
+2025-10-17T17:01:30.6646129+08:00 [INF]
+FastGithub.DomainResolve.DomainResolver
+education.github.com:443->[140.82.112.21, 140.82.112.22, 140.82.113.22]
+
+2025-10-17T17:01:39.1494921+08:00 [WRN]
+FastGithub.DomainResolve.DnsClient
+js.monitor.azure.com@119.29.29.29:53->Unable to read data from the transport connection: 远程主机强迫关闭了一个现有的连接。.
+
+2025-10-17T17:01:39.3204557+08:00 [INF]
+FastGithub.DomainResolve.DomainResolver
+js.monitor.azure.com:443->[13.107.213.50, 13.107.246.50, 13.107.246.44]
+
+2025-10-17T17:01:41.6742530+08:00 [WRN]
+FastGithub.DomainResolve.DnsClient
+codeload.github.com@119.29.29.29:53->Unable to read data from the transport connection: 远程主机强迫关闭了一个现有的连接。.
+
+2025-10-17T17:01:41.9639176+08:00 [INF]
+FastGithub.DomainResolve.DomainResolver
+codeload.github.com:443->[20.205.243.165, 140.82.114.10]
+
+2025-10-17T17:01:44.0444536+08:00 [WRN]
+FastGithub.DomainResolve.DnsClient
+copilot-telemetry.githubusercontent.com@119.29.29.29:53->Unable to read data from the transport connection: 远程主机强迫关闭了一个现有的连接。.
+
+2025-10-17T17:01:44.1425623+08:00 [INF]
+FastGithub.DomainResolve.DomainResolver
+copilot-telemetry.githubusercontent.com:443->[140.82.112.21, 140.82.112.22]
+
+2025-10-17T17:01:48.7053606+08:00 [INF]
+FastGithub.DomainResolve.DomainResolver
+login.microsoftonline.com:443->[40.126.35.145, 40.126.35.80, 20.190.148.163]
+
+2025-10-17T17:01:50.8212088+08:00 [WRN]
+FastGithub.DomainResolve.DnsClient
+collector.github.com@119.29.29.29:53->Unable to read data from the transport connection: 远程主机强迫关闭了一个现有的连接。.
+
+2025-10-17T17:01:51.1208801+08:00 [INF]
+FastGithub.DomainResolve.DomainResolver
+collector.github.com:443->[140.82.113.21, 140.82.112.22, 140.82.114.21]
+
+2025-10-17T17:01:57.0345831+08:00 [WRN]
+FastGithub.DomainResolve.DnsClient
+az667904.vo.msecnd.net@119.29.29.29:53->Unable to read data from the transport connection: 远程主机强迫关闭了一个现有的连接。.
+
+2025-10-17T17:01:57.3974006+08:00 [INF]
+FastGithub.DomainResolve.DomainResolver
+az667904.vo.msecnd.net:443->[23.206.188.206, 23.206.188.207, 23.213.53.139]
+
+2025-10-17T17:02:24.8139709+08:00 [WRN]
+FastGithub.DomainResolve.DnsClient
+user-images.githubusercontent.com@119.29.29.29:53->由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。
+
+2025-10-17T17:02:29.9361612+08:00 [INF]
+FastGithub.DomainResolve.DomainResolver
+user-images.githubusercontent.com:443->[185.199.109.133, 185.199.108.133, 185.199.111.133]
+
+2025-10-17T17:02:53.5785968+08:00 [WRN]
+FastGithub.DomainResolve.DnsClient
+psg1-collabhubrtc.officeapps.live.com@119.29.29.29:53->由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。
+
+2025-10-17T17:02:53.7469582+08:00 [INF]
+FastGithub.DomainResolve.DomainResolver
+psg1-collabhubrtc.officeapps.live.com:443->[52.108.68.0]
+
+2025-10-17T17:03:29.7340136+08:00 [WRN]
+FastGithub.DomainResolve.DnsClient
+avatars.githubusercontent.com@119.29.29.29:53->Unable to read data from the transport connection: 远程主机强迫关闭了一个现有的连接。.
+
+2025-10-17T17:03:29.8212368+08:00 [INF]
+FastGithub.DomainResolve.DomainResolver
+avatars.githubusercontent.com:443->[185.199.109.133, 185.199.108.133, 185.199.111.133]
+
+2025-10-17T17:03:43.2678038+08:00 [INF]
+FastGithub.PacketIntercept.Dns.DnsInterceptor
+login.live.com->127.0.0.1
+
+2025-10-17T17:03:44.7816607+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://login.live.com/RST2.srf responded 200 in 547.3448 ms
+
+2025-10-17T17:03:54.0478364+08:00 [WRN]
+FastGithub.DomainResolve.DnsClient
+westus-0.in.applicationinsights.azure.com@119.29.29.29:53->由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。
+
+2025-10-17T17:03:54.3271306+08:00 [INF]
+FastGithub.DomainResolve.DomainResolver
+westus-0.in.applicationinsights.azure.com:443->[20.189.172.32, 20.189.172.73]
+
+2025-10-17T17:05:23.4617963+08:00 [WRN]
+FastGithub.DomainResolve.DnsClient
+raw.githubusercontent.com@119.29.29.29:53->Unable to read data from the transport connection: 远程主机强迫关闭了一个现有的连接。.
+
+2025-10-17T17:05:23.5494631+08:00 [INF]
+FastGithub.DomainResolve.DomainResolver
+raw.githubusercontent.com:443->[185.199.109.133, 185.199.108.133, 185.199.111.133]
+
+2025-10-17T17:05:24.6135427+08:00 [WRN]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://release-assets.githubusercontent.com/github-production-release-asset/658928958/d5b43216-85f3-4071-860d-1fe6ffdd6107 responded 206 in 427460.9768 ms
+System.Threading.Tasks.TaskCanceledException: The operation was canceled.
+System.IO.IOException: Unable to read data from the transport connection: 由于线程退出或应用程序请求，已中止 I/O 操作。.
+System.Net.Sockets.SocketException: 由于线程退出或应用程序请求，已中止 I/O 操作。
+
+
+2025-10-17T17:05:29.7689270+08:00 [WRN]
+FastGithub.DomainResolve.DnsClient
+marketplace.visualstudio.com@119.29.29.29:53->Unable to read data from the transport connection: 远程主机强迫关闭了一个现有的连接。.
+
+2025-10-17T17:05:29.9802840+08:00 [INF]
+FastGithub.DomainResolve.DomainResolver
+marketplace.visualstudio.com:443->[150.171.73.16, 150.171.74.16]
+
+2025-10-17T17:05:49.3701160+08:00 [INF]
+FastGithub.PacketIntercept.Dns.DnsInterceptor
+fp-afd-nocache-ccp.azureedge.net->127.0.0.1
+
+2025-10-17T17:06:03.7575408+08:00 [WRN]
+FastGithub.DomainResolve.DnsClient
+eastus-8.in.applicationinsights.azure.com@119.29.29.29:53->Unable to read data from the transport connection: 远程主机强迫关闭了一个现有的连接。.
+
+2025-10-17T17:06:04.0823689+08:00 [INF]
+FastGithub.DomainResolve.DomainResolver
+eastus-8.in.applicationinsights.azure.com:443->[52.179.73.44]
+
+2025-10-17T17:06:15.5314707+08:00 [INF]
+FastGithub.DomainResolve.DomainResolver
+mrodevicemgr.officeapps.live.com:443->[52.110.8.131, 52.110.8.142, 52.110.8.164]
+
+2025-10-17T17:06:17.6342249+08:00 [INF]
+FastGithub.PacketIntercept.Dns.DnsInterceptor
+westus-0.in.applicationinsights.azure.com->127.0.0.1
+
+2025-10-17T17:06:18.5252158+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://westus-0.in.applicationinsights.azure.com/v2.1/track responded 200 in 860.4706 ms
+
+2025-10-17T17:06:18.5309473+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://westus-0.in.applicationinsights.azure.com/v2.1/track responded 200 in 867.6032 ms
+
+2025-10-17T17:06:22.2689208+08:00 [WRN]
+FastGithub.DomainResolve.DnsClient
+release-assets.githubusercontent.com@119.29.29.29:53->Unable to read data from the transport connection: 远程主机强迫关闭了一个现有的连接。.
+
+2025-10-17T17:06:22.3527301+08:00 [INF]
+FastGithub.DomainResolve.DomainResolver
+release-assets.githubusercontent.com:443->[185.199.109.133, 185.199.108.133, 185.199.111.133]
+
+2025-10-17T17:06:24.3542529+08:00 [WRN]
+FastGithub.DomainResolve.DnsClient
+alive.github.com@119.29.29.29:53->Unable to read data from the transport connection: 远程主机强迫关闭了一个现有的连接。.
+
+2025-10-17T17:06:24.6677871+08:00 [INF]
+FastGithub.DomainResolve.DomainResolver
+alive.github.com:443->[140.82.114.25, 140.82.113.26, 140.82.112.25]
+
+2025-10-17T17:06:27.4722107+08:00 [INF]
+FastGithub.DomainResolve.DomainResolver
+api.github.com:443->[20.205.243.168, 140.82.121.6]
+
+2025-10-17T17:06:35.3911255+08:00 [WRN]
+FastGithub.DomainResolve.DnsClient
+github.com@119.29.29.29:53->Unable to read data from the transport connection: 远程主机强迫关闭了一个现有的连接。.
+
+2025-10-17T17:06:35.7442835+08:00 [INF]
+FastGithub.DomainResolve.DomainResolver
+github.com:443->[20.205.243.166, 140.82.116.4, 140.82.121.4]
+
+2025-10-17T17:06:37.2955633+08:00 [INF]
+FastGithub.DomainResolve.DomainResolver
+codeload.github.com:443->[20.205.243.165, 140.82.116.10, 140.82.114.10]
+
+2025-10-17T17:06:38.9415899+08:00 [INF]
+FastGithub.DomainResolve.DomainResolver
+copilot-telemetry.githubusercontent.com:443->[140.82.112.22, 140.82.112.21, 140.82.113.22]
+
+2025-10-17T17:06:39.5326124+08:00 [INF]
+FastGithub.DomainResolve.DomainResolver
+westus-0.in.applicationinsights.azure.com:443->[20.189.172.33, 20.189.172.32, 20.189.172.73]
+
+2025-10-17T17:06:40.3968631+08:00 [INF]
+FastGithub.AppHostedService
+正在主动关闭，因为父进程已退出
+
+2025-10-17T17:06:41.4354539+08:00 [INF]
+FastGithub.PacketIntercept.Dns.DnsInterceptor
+release-assets.githubusercontent.com->127.0.0.1
+
+2025-10-17T17:06:41.4415821+08:00 [WRN]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://release-assets.githubusercontent.com/github-production-release-asset/658928958/d5b43216-85f3-4071-860d-1fe6ffdd6107 responded 206 in 650348.5957 ms
+System.Threading.Tasks.TaskCanceledException: The operation was canceled.
+System.IO.IOException: Unable to read data from the transport connection: 由于线程退出或应用程序请求，已中止 I/O 操作。.
+System.Net.Sockets.SocketException: 由于线程退出或应用程序请求，已中止 I/O 操作。
+
+
+2025-10-17T17:06:41.4422207+08:00 [WRN]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://release-assets.githubusercontent.com/github-production-release-asset/658928958/d5b43216-85f3-4071-860d-1fe6ffdd6107 responded 206 in 604162.3068 ms
+System.Threading.Tasks.TaskCanceledException: The operation was canceled.
+System.IO.IOException: The read operation failed, see inner exception.
+System.ObjectDisposedException: Cannot access a disposed object.
+Object name: 'SslStream'.
+
+
+2025-10-17T17:06:41.4422181+08:00 [WRN]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://release-assets.githubusercontent.com/github-production-release-asset/658928958/d5b43216-85f3-4071-860d-1fe6ffdd6107 responded 206 in 650345.787 ms
+System.Threading.Tasks.TaskCanceledException: The operation was canceled.
+System.IO.IOException: The read operation failed, see inner exception.
+System.ObjectDisposedException: Cannot access a disposed object.
+Object name: 'System.Net.Sockets.NetworkStream'.
+
+
+2025-10-17T17:06:41.4430436+08:00 [WRN]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://release-assets.githubusercontent.com/github-production-release-asset/658928958/d5b43216-85f3-4071-860d-1fe6ffdd6107 responded 206 in 480010.9799 ms
+System.Threading.Tasks.TaskCanceledException: The operation was canceled.
+System.IO.IOException: The read operation failed, see inner exception.
+System.ObjectDisposedException: Cannot access a disposed object.
+Object name: 'System.Net.Sockets.NetworkStream'.
+
+
+2025-10-17T17:06:41.4439325+08:00 [WRN]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://release-assets.githubusercontent.com/github-production-release-asset/658928958/d5b43216-85f3-4071-860d-1fe6ffdd6107 responded 200 in 431298.4132 ms
+System.Threading.Tasks.TaskCanceledException: The operation was canceled.
+System.IO.IOException: The read operation failed, see inner exception.
+System.ObjectDisposedException: Cannot access a disposed object.
+Object name: 'SslStream'.
+
+
+2025-10-17T17:06:41.4506683+08:00 [INF]
+FastGithub.PacketIntercept.Dns.DnsInterceptor
+release-assets.githubusercontent.com->::1
+
+2025-10-17T17:06:41.5279112+08:00 [INF]
+FastGithub.PacketIntercept.Dns.DnsInterceptor
+release-assets.githubusercontent.com->::1
+

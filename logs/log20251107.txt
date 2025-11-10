@@ -1,0 +1,1904 @@
+2025-11-07T00:03:31.3487055+08:00 [INF]
+FastGithub.PacketIntercept.Dns.DnsInterceptor
+update.code.visualstudio.com->127.0.0.1
+
+2025-11-07T00:03:31.8715317+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://update.code.visualstudio.com/api/update/win32-x64/stable/7d842fb85a0275a4a8e4d7e040d2625abbf7f084 responded 204 in 489.6384 ms
+
+2025-11-07T00:15:21.2038205+08:00 [INF]
+FastGithub.PacketIntercept.Dns.DnsInterceptor
+westus-0.in.applicationinsights.azure.com->127.0.0.1
+
+2025-11-07T00:15:22.3748196+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://westus-0.in.applicationinsights.azure.com/v2.1/track responded 200 in 764.342 ms
+
+2025-11-07T00:52:08.7853202+08:00 [INF]
+FastGithub.PacketIntercept.Dns.DnsInterceptor
+api.github.com->127.0.0.1
+
+2025-11-07T00:52:09.6846675+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://api.github.com/repos/likelovewant/ollama-for-amd/releases/:id responded 404 in 829.7994 ms
+
+2025-11-07T00:53:11.1919908+08:00 [INF]
+FastGithub.PacketIntercept.Dns.DnsInterceptor
+dev.ditu.live.com->127.0.0.1
+
+2025-11-07T00:53:17.8867849+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://dev.ditu.live.com/REST/V1/MapControlConfiguration/native/3.220.2005.0 responded 200 in 5368.2651 ms
+
+2025-11-07T00:53:18.1259356+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://dev.ditu.live.com/REST/v1/Imagery/Copyright/zh-hans-cn/243 responded 200 in 2447.5648 ms
+
+2025-11-07T00:53:19.2450360+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://dev.ditu.live.com/REST/V1/MapControlConfiguration/native/3.220.2005.0 responded 200 in 5262.9689 ms
+
+2025-11-07T01:00:21.2285385+08:00 [INF]
+FastGithub.PacketIntercept.Dns.DnsInterceptor
+westus-0.in.applicationinsights.azure.com->127.0.0.1
+
+2025-11-07T01:00:22.1558117+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://westus-0.in.applicationinsights.azure.com/v2.1/track responded 200 in 919.5467 ms
+
+2025-11-07T01:03:31.3804221+08:00 [INF]
+FastGithub.PacketIntercept.Dns.DnsInterceptor
+update.code.visualstudio.com->127.0.0.1
+
+2025-11-07T01:03:31.9053037+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://update.code.visualstudio.com/api/update/win32-x64/stable/7d842fb85a0275a4a8e4d7e040d2625abbf7f084 responded 204 in 506.7531 ms
+
+2025-11-07T01:20:44.2295154+08:00 [INF]
+FastGithub.PacketIntercept.Dns.DnsInterceptor
+login.live.com->127.0.0.1
+
+2025-11-07T01:20:45.5454276+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://login.live.com/RST2.srf responded 200 in 1207.8363 ms
+
+2025-11-07T01:30:21.2336349+08:00 [INF]
+FastGithub.PacketIntercept.Dns.DnsInterceptor
+westus-0.in.applicationinsights.azure.com->127.0.0.1
+
+2025-11-07T01:30:22.0169791+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://westus-0.in.applicationinsights.azure.com/v2.1/track responded 200 in 774.8049 ms
+
+2025-11-07T01:45:21.2462542+08:00 [INF]
+FastGithub.PacketIntercept.Dns.DnsInterceptor
+westus-0.in.applicationinsights.azure.com->127.0.0.1
+
+2025-11-07T01:45:22.1623517+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://westus-0.in.applicationinsights.azure.com/v2.1/track responded 200 in 905.4065 ms
+
+2025-11-07T01:52:09.7294178+08:00 [INF]
+FastGithub.PacketIntercept.Dns.DnsInterceptor
+api.github.com->127.0.0.1
+
+2025-11-07T01:52:10.5395569+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://api.github.com/repos/likelovewant/ollama-for-amd/releases/:id responded 404 in 757.1024 ms
+
+2025-11-07T02:00:21.2664235+08:00 [INF]
+FastGithub.PacketIntercept.Dns.DnsInterceptor
+westus-0.in.applicationinsights.azure.com->127.0.0.1
+
+2025-11-07T02:00:22.0003533+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://westus-0.in.applicationinsights.azure.com/v2.1/track responded 200 in 726.2778 ms
+
+2025-11-07T02:03:31.4113033+08:00 [INF]
+FastGithub.PacketIntercept.Dns.DnsInterceptor
+update.code.visualstudio.com->127.0.0.1
+
+2025-11-07T02:03:31.8543525+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://update.code.visualstudio.com/api/update/win32-x64/stable/7d842fb85a0275a4a8e4d7e040d2625abbf7f084 responded 204 in 425.2432 ms
+
+2025-11-07T02:09:04.9165178+08:00 [INF]
+FastGithub.PacketIntercept.Dns.DnsInterceptor
+marketplace.visualstudio.com->127.0.0.1
+
+2025-11-07T02:09:05.5541676+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+OPTIONS https://marketplace.visualstudio.com/_apis/public/gallery/vscode/donjayamanne/python-environment-manager/latest responded 200 in 611.8956 ms
+
+2025-11-07T02:09:05.5541757+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+OPTIONS https://marketplace.visualstudio.com/_apis/public/gallery/vscode/003/autojs6-vscode-ext/latest responded 200 in 613.1782 ms
+
+2025-11-07T02:09:05.5608404+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+OPTIONS https://marketplace.visualstudio.com/_apis/public/gallery/vscode/github/copilot/latest responded 200 in 618.6908 ms
+
+2025-11-07T02:09:05.5638961+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+OPTIONS https://marketplace.visualstudio.com/_apis/public/gallery/vscode/batisteo/vscode-django/latest responded 200 in 620.7239 ms
+
+2025-11-07T02:09:05.5734445+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+OPTIONS https://marketplace.visualstudio.com/_apis/public/gallery/vscode/fougas/msys2/latest responded 200 in 628.6995 ms
+
+2025-11-07T02:09:05.5734963+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+OPTIONS https://marketplace.visualstudio.com/_apis/public/gallery/vscode/donjayamanne/python-extension-pack/latest responded 200 in 629.5882 ms
+
+2025-11-07T02:09:05.5754547+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+OPTIONS https://marketplace.visualstudio.com/_apis/public/gallery/vscode/710850609/auto-js-vscodeext-fixed/latest responded 200 in 631.5464 ms
+
+2025-11-07T02:09:05.5827989+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+OPTIONS https://marketplace.visualstudio.com/_apis/public/gallery/vscode/etmoffat/pip-packages/latest responded 200 in 638.0514 ms
+
+2025-11-07T02:09:05.5902281+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+OPTIONS https://marketplace.visualstudio.com/_apis/public/gallery/vscode/ms-python/debugpy/latest responded 200 in 635.5265 ms
+
+2025-11-07T02:09:05.5967417+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+OPTIONS https://marketplace.visualstudio.com/_apis/public/gallery/vscode/github/copilot-chat/latest responded 200 in 651.3563 ms
+
+2025-11-07T02:09:05.6071507+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+OPTIONS https://marketplace.visualstudio.com/_apis/public/gallery/vscode/mechatroner/rainbow-csv/latest responded 200 in 657.5624 ms
+
+2025-11-07T02:09:05.6120016+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+OPTIONS https://marketplace.visualstudio.com/_apis/public/gallery/vscode/kevinrose/vsc-python-indent/latest responded 200 in 666.2078 ms
+
+2025-11-07T02:09:05.6204174+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+OPTIONS https://marketplace.visualstudio.com/_apis/public/gallery/vscode/ms-python/vscode-pylance/latest responded 200 in 657.1724 ms
+
+2025-11-07T02:09:05.6304500+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+OPTIONS https://marketplace.visualstudio.com/_apis/public/gallery/vscode/meet-gandhi-aisera/chromadb-auto-installation/latest responded 200 in 678.6244 ms
+
+2025-11-07T02:09:05.6349814+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+OPTIONS https://marketplace.visualstudio.com/_apis/public/gallery/vscode/ms-python/vscode-python-envs/latest responded 200 in 670.3277 ms
+
+2025-11-07T02:09:05.6414246+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+OPTIONS https://marketplace.visualstudio.com/_apis/public/gallery/vscode/ms-python/python/latest responded 200 in 683.4213 ms
+
+2025-11-07T02:09:05.6461451+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+OPTIONS https://marketplace.visualstudio.com/_apis/public/gallery/vscode/ms-vscode-remote/vscode-remote-extensionpack/latest responded 200 in 666.7123 ms
+
+2025-11-07T02:09:05.6511244+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+OPTIONS https://marketplace.visualstudio.com/_apis/public/gallery/vscode/ms-vscode-remote/remote-ssh/latest responded 200 in 679.2815 ms
+
+2025-11-07T02:09:05.6645682+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+OPTIONS https://marketplace.visualstudio.com/_apis/public/gallery/vscode/ms-vscode-remote/remote-ssh-edit/latest responded 200 in 692.5347 ms
+
+2025-11-07T02:09:05.6735261+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+OPTIONS https://marketplace.visualstudio.com/_apis/public/gallery/vscode/ms-vscode-remote/remote-containers/latest responded 200 in 705.1299 ms
+
+2025-11-07T02:09:05.6816156+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+OPTIONS https://marketplace.visualstudio.com/_apis/public/gallery/vscode/njpwerner/autodocstring/latest responded 200 in 680.899 ms
+
+2025-11-07T02:09:05.6947939+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+OPTIONS https://marketplace.visualstudio.com/_apis/public/gallery/vscode/ms-vscode/remote-explorer/latest responded 200 in 702.4776 ms
+
+2025-11-07T02:09:05.7023509+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+OPTIONS https://marketplace.visualstudio.com/_apis/public/gallery/vscode/ms-vscode/cpptools/latest responded 200 in 716.8691 ms
+
+2025-11-07T02:09:05.7079656+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+OPTIONS https://marketplace.visualstudio.com/_apis/public/gallery/vscode/ms-vscode/remote-server/latest responded 200 in 714.8669 ms
+
+2025-11-07T02:09:05.7232647+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+OPTIONS https://marketplace.visualstudio.com/_apis/public/gallery/vscode/ms-vscode-remote/remote-wsl/latest responded 200 in 745.932 ms
+
+2025-11-07T02:09:05.7296543+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+OPTIONS https://marketplace.visualstudio.com/_apis/public/gallery/vscode/openai/chatgpt/latest responded 200 in 725.6105 ms
+
+2025-11-07T02:09:05.7325300+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+OPTIONS https://marketplace.visualstudio.com/_apis/public/gallery/vscode/ms-vscode/cmake-tools/latest responded 200 in 749.6664 ms
+
+2025-11-07T02:09:05.7371802+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+OPTIONS https://marketplace.visualstudio.com/_apis/public/gallery/vscode/tencentcloud/tencent-cloud-vscode-toolkit/latest responded 200 in 696.766 ms
+
+2025-11-07T02:09:05.7427240+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+OPTIONS https://marketplace.visualstudio.com/_apis/public/gallery/vscode/shd101wyy/markdown-preview-enhanced/latest responded 200 in 725.0435 ms
+
+2025-11-07T02:09:05.7487201+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+OPTIONS https://marketplace.visualstudio.com/_apis/public/gallery/vscode/ms-vscode/powershell/latest responded 200 in 761.6369 ms
+
+2025-11-07T02:09:05.7531349+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+OPTIONS https://marketplace.visualstudio.com/_apis/public/gallery/vscode/qwtel/sqlite-viewer/latest responded 200 in 743.5006 ms
+
+2025-11-07T02:09:05.7579092+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+OPTIONS https://marketplace.visualstudio.com/_apis/public/gallery/vscode/petersteiner/pip-installer/latest responded 200 in 752.6453 ms
+
+2025-11-07T02:09:05.7915400+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+OPTIONS https://marketplace.visualstudio.com/_apis/public/gallery/vscode/the0807/uv-toolkit/latest responded 200 in 751.1128 ms
+
+2025-11-07T02:09:05.7686893+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+OPTIONS https://marketplace.visualstudio.com/_apis/public/gallery/vscode/tiaod/autojs-watch/latest responded 200 in 722.5456 ms
+
+2025-11-07T02:09:05.7740597+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+OPTIONS https://marketplace.visualstudio.com/_apis/public/gallery/vscode/slightc/pip-manager/latest responded 200 in 754.0202 ms
+
+2025-11-07T02:09:05.7797464+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+OPTIONS https://marketplace.visualstudio.com/_apis/public/gallery/vscode/visualstudioexptteam/intellicode-api-usage-examples/latest responded 200 in 723.4191 ms
+
+2025-11-07T02:09:05.7848282+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+OPTIONS https://marketplace.visualstudio.com/_apis/public/gallery/vscode/redhat/java/latest responded 200 in 771.3689 ms
+
+2025-11-07T02:09:05.7629171+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+OPTIONS https://marketplace.visualstudio.com/_apis/public/gallery/vscode/visualstudioexptteam/vscodeintellicode/latest responded 200 in 696.3515 ms
+
+2025-11-07T02:09:05.8004963+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+OPTIONS https://marketplace.visualstudio.com/_apis/public/gallery/vscode/vscjava/vscode-java-dependency/latest responded 200 in 719.647 ms
+
+2025-11-07T02:09:05.8085708+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+OPTIONS https://marketplace.visualstudio.com/_apis/public/gallery/vscode/vscjava/vscode-gradle/latest responded 200 in 741.6719 ms
+
+2025-11-07T02:09:05.8165422+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+OPTIONS https://marketplace.visualstudio.com/_apis/public/gallery/vscode/vscjava/vscode-java-pack/latest responded 200 in 735.5574 ms
+
+2025-11-07T02:09:05.8240338+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+OPTIONS https://marketplace.visualstudio.com/_apis/public/gallery/vscode/vscjava/vscode-java-debug/latest responded 200 in 750.2051 ms
+
+2025-11-07T02:09:05.8284808+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+OPTIONS https://marketplace.visualstudio.com/_apis/public/gallery/vscode/vscjava/vscode-maven/latest responded 200 in 740.4145 ms
+
+2025-11-07T02:09:05.8389336+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+OPTIONS https://marketplace.visualstudio.com/_apis/public/gallery/vscode/wholroyd/jinja/latest responded 200 in 739.6132 ms
+
+2025-11-07T02:09:05.8442292+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+OPTIONS https://marketplace.visualstudio.com/_apis/public/gallery/vscode/warm3snow/vscode-ollama/latest responded 200 in 746.3661 ms
+
+2025-11-07T02:09:05.8507662+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+OPTIONS https://marketplace.visualstudio.com/_apis/public/gallery/vscode/wilinz/autoxjs-ext/latest responded 200 in 746.6394 ms
+
+2025-11-07T02:09:05.8574861+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+OPTIONS https://marketplace.visualstudio.com/_apis/public/gallery/vscode/yashu/autojs-clipboard/latest responded 200 in 752.3768 ms
+
+2025-11-07T02:09:05.8628526+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://marketplace.visualstudio.com/_apis/public/gallery/vscode/mechatroner/rainbow-csv/latest responded 200 in 175.9692 ms
+
+2025-11-07T02:09:05.8711548+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://marketplace.visualstudio.com/_apis/public/gallery/vscode/donjayamanne/python-environment-manager/latest responded 200 in 306.5641 ms
+
+2025-11-07T02:09:05.8816230+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://marketplace.visualstudio.com/_apis/public/gallery/vscode/003/autojs6-vscode-ext/latest responded 200 in 298.0117 ms
+
+2025-11-07T02:09:05.8896379+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://marketplace.visualstudio.com/_apis/public/gallery/vscode/donjayamanne/python-extension-pack/latest responded 200 in 276.3695 ms
+
+2025-11-07T02:09:05.9006648+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://marketplace.visualstudio.com/_apis/public/gallery/vscode/batisteo/vscode-django/latest responded 200 in 288.4044 ms
+
+2025-11-07T02:09:05.9106532+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://marketplace.visualstudio.com/_apis/public/gallery/vscode/github/copilot/latest responded 200 in 298.4401 ms
+
+2025-11-07T02:09:05.9186998+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://marketplace.visualstudio.com/_apis/public/gallery/vscode/ms-python/python/latest responded 200 in 89.4333 ms
+
+2025-11-07T02:09:05.9249969+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://marketplace.visualstudio.com/_apis/public/gallery/vscode/fougas/msys2/latest responded 200 in 312.2044 ms
+
+2025-11-07T02:09:05.9350110+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://marketplace.visualstudio.com/_apis/public/gallery/vscode/ms-vscode-remote/remote-containers/latest responded 200 in 103.6777 ms
+
+2025-11-07T02:09:05.9447542+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://marketplace.visualstudio.com/_apis/public/gallery/vscode/ms-vscode-remote/remote-ssh-edit/latest responded 200 in 114.2246 ms
+
+2025-11-07T02:09:05.9534629+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://marketplace.visualstudio.com/_apis/public/gallery/vscode/visualstudioexptteam/vscodeintellicode/latest responded 200 in 76.9774 ms
+
+2025-11-07T02:09:05.9624712+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://marketplace.visualstudio.com/_apis/public/gallery/vscode/710850609/auto-js-vscodeext-fixed/latest responded 200 in 280.0974 ms
+
+2025-11-07T02:09:05.9712915+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://marketplace.visualstudio.com/_apis/public/gallery/vscode/ms-python/vscode-pylance/latest responded 200 in 283.7921 ms
+
+2025-11-07T02:09:05.9751275+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://marketplace.visualstudio.com/_apis/public/gallery/vscode/kevinrose/vsc-python-indent/latest responded 200 in 287.6559 ms
+
+2025-11-07T02:09:05.9826474+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://marketplace.visualstudio.com/_apis/public/gallery/vscode/meet-gandhi-aisera/chromadb-auto-installation/latest responded 200 in 294.8905 ms
+
+2025-11-07T02:09:05.9890004+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://marketplace.visualstudio.com/_apis/public/gallery/vscode/etmoffat/pip-packages/latest responded 200 in 305.124 ms
+
+2025-11-07T02:09:05.9974958+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://marketplace.visualstudio.com/_apis/public/gallery/vscode/ms-python/vscode-python-envs/latest responded 200 in 309.7737 ms
+
+2025-11-07T02:09:06.1067675+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://marketplace.visualstudio.com/_apis/public/gallery/vscode/ms-vscode-remote/vscode-remote-extensionpack/latest responded 200 in 276.6369 ms
+
+2025-11-07T02:09:06.1117212+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://marketplace.visualstudio.com/_apis/public/gallery/vscode/slightc/pip-manager/latest responded 200 in 277.3042 ms
+
+2025-11-07T02:09:06.1130822+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://marketplace.visualstudio.com/_apis/public/gallery/vscode/ms-vscode-remote/remote-ssh/latest responded 200 in 282.916 ms
+
+2025-11-07T02:09:06.1148405+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://marketplace.visualstudio.com/_apis/public/gallery/vscode/tiaod/autojs-watch/latest responded 200 in 280.4646 ms
+
+2025-11-07T02:09:06.1159801+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://marketplace.visualstudio.com/_apis/public/gallery/vscode/ms-vscode/remote-explorer/latest responded 200 in 284.054 ms
+
+2025-11-07T02:09:06.1160152+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://marketplace.visualstudio.com/_apis/public/gallery/vscode/ms-vscode-remote/remote-wsl/latest responded 200 in 283.02 ms
+
+2025-11-07T02:09:06.1160753+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://marketplace.visualstudio.com/_apis/public/gallery/vscode/openai/chatgpt/latest responded 200 in 282.9692 ms
+
+2025-11-07T02:09:06.1317325+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://marketplace.visualstudio.com/_apis/public/gallery/vscode/visualstudioexptteam/intellicode-api-usage-examples/latest responded 200 in 296.9892 ms
+
+2025-11-07T02:09:06.1368434+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://marketplace.visualstudio.com/_apis/public/gallery/vscode/ms-vscode/cmake-tools/latest responded 200 in 303.3532 ms
+
+2025-11-07T02:09:06.1439240+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://marketplace.visualstudio.com/_apis/public/gallery/vscode/njpwerner/autodocstring/latest responded 200 in 312.6055 ms
+
+2025-11-07T02:09:06.1516290+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://marketplace.visualstudio.com/_apis/public/gallery/vscode/tencentcloud/tencent-cloud-vscode-toolkit/latest responded 200 in 317.8898 ms
+
+2025-11-07T02:09:06.1584513+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://marketplace.visualstudio.com/_apis/public/gallery/vscode/ms-vscode/remote-server/latest responded 200 in 325.4341 ms
+
+2025-11-07T02:09:06.1638292+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://marketplace.visualstudio.com/_apis/public/gallery/vscode/ms-vscode/cpptools/latest responded 200 in 331.417 ms
+
+2025-11-07T02:09:06.1685294+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://marketplace.visualstudio.com/_apis/public/gallery/vscode/petersteiner/pip-installer/latest responded 200 in 334.4676 ms
+
+2025-11-07T02:09:06.1760134+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://marketplace.visualstudio.com/_apis/public/gallery/vscode/vscjava/vscode-java-pack/latest responded 200 in 298.5205 ms
+
+2025-11-07T02:09:06.1819727+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://marketplace.visualstudio.com/_apis/public/gallery/vscode/vscjava/vscode-gradle/latest responded 200 in 304.9018 ms
+
+2025-11-07T02:09:06.1890713+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://marketplace.visualstudio.com/_apis/public/gallery/vscode/vscjava/vscode-maven/latest responded 200 in 297.6685 ms
+
+2025-11-07T02:09:06.1977853+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://marketplace.visualstudio.com/_apis/public/gallery/vscode/vscjava/vscode-java-debug/latest responded 200 in 320.2662 ms
+
+2025-11-07T02:09:06.2043889+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://marketplace.visualstudio.com/_apis/public/gallery/vscode/redhat/java/latest responded 200 in 331.3659 ms
+
+2025-11-07T02:09:06.2104355+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://marketplace.visualstudio.com/_apis/public/gallery/vscode/ms-python/debugpy/latest responded 200 in 524.3308 ms
+
+2025-11-07T02:09:06.2175464+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://marketplace.visualstudio.com/_apis/public/gallery/vscode/vscjava/vscode-java-dependency/latest responded 200 in 340.8825 ms
+
+2025-11-07T02:09:06.2248165+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://marketplace.visualstudio.com/_apis/public/gallery/vscode/the0807/uv-toolkit/latest responded 200 in 390.4616 ms
+
+2025-11-07T02:09:06.2326515+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://marketplace.visualstudio.com/_apis/public/gallery/vscode/wholroyd/jinja/latest responded 200 in 340.3572 ms
+
+2025-11-07T02:09:06.2361949+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://marketplace.visualstudio.com/_apis/public/gallery/vscode/yashu/autojs-clipboard/latest responded 200 in 287.915 ms
+
+2025-11-07T02:09:06.2404080+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://marketplace.visualstudio.com/_apis/public/gallery/vscode/wilinz/autoxjs-ext/latest responded 200 in 292.8264 ms
+
+2025-11-07T02:09:06.3111232+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://marketplace.visualstudio.com/_apis/public/gallery/vscode/qwtel/sqlite-viewer/latest responded 200 in 477.0753 ms
+
+2025-11-07T02:09:06.3849223+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://marketplace.visualstudio.com/_apis/public/gallery/vscode/github/copilot-chat/latest responded 200 in 698.4199 ms
+
+2025-11-07T02:09:06.5205394+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://marketplace.visualstudio.com/_apis/public/gallery/vscode/ms-vscode/powershell/latest responded 200 in 686.6927 ms
+
+2025-11-07T02:09:06.6136399+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://marketplace.visualstudio.com/_apis/public/gallery/vscode/shd101wyy/markdown-preview-enhanced/latest responded 200 in 779.8265 ms
+
+2025-11-07T02:09:06.6892062+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://marketplace.visualstudio.com/_apis/public/gallery/vscode/warm3snow/vscode-ollama/latest responded 200 in 785.4274 ms
+
+2025-11-07T02:30:21.2937504+08:00 [INF]
+FastGithub.PacketIntercept.Dns.DnsInterceptor
+westus-0.in.applicationinsights.azure.com->127.0.0.1
+
+2025-11-07T02:30:22.1236148+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://westus-0.in.applicationinsights.azure.com/v2.1/track responded 200 in 818.5304 ms
+
+2025-11-07T02:52:10.5792849+08:00 [INF]
+FastGithub.PacketIntercept.Dns.DnsInterceptor
+api.github.com->127.0.0.1
+
+2025-11-07T02:52:11.2731409+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://api.github.com/repos/likelovewant/ollama-for-amd/releases/:id responded 404 in 649.4864 ms
+
+2025-11-07T03:03:31.4287743+08:00 [INF]
+FastGithub.PacketIntercept.Dns.DnsInterceptor
+update.code.visualstudio.com->127.0.0.1
+
+2025-11-07T03:03:31.9173604+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://update.code.visualstudio.com/api/update/win32-x64/stable/7d842fb85a0275a4a8e4d7e040d2625abbf7f084 responded 204 in 470.2251 ms
+
+2025-11-07T03:24:19.9259018+08:00 [INF]
+FastGithub.PacketIntercept.Dns.DnsInterceptor
+login.live.com->127.0.0.1
+
+2025-11-07T03:24:20.6461241+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://login.live.com/RST2.srf responded 200 in 643.7594 ms
+
+2025-11-07T03:52:11.3149919+08:00 [INF]
+FastGithub.PacketIntercept.Dns.DnsInterceptor
+api.github.com->127.0.0.1
+
+2025-11-07T03:52:11.9788385+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://api.github.com/repos/likelovewant/ollama-for-amd/releases/:id responded 404 in 617.9242 ms
+
+2025-11-07T04:03:31.4568268+08:00 [INF]
+FastGithub.PacketIntercept.Dns.DnsInterceptor
+update.code.visualstudio.com->127.0.0.1
+
+2025-11-07T04:03:31.8854927+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://update.code.visualstudio.com/api/update/win32-x64/stable/7d842fb85a0275a4a8e4d7e040d2625abbf7f084 responded 204 in 409.0963 ms
+
+2025-11-07T04:46:27.2947571+08:00 [INF]
+FastGithub.PacketIntercept.Dns.DnsInterceptor
+login.live.com->127.0.0.1
+
+2025-11-07T04:46:28.0006255+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://login.live.com/RST2.srf responded 200 in 634.2571 ms
+
+2025-11-07T04:52:12.0241925+08:00 [INF]
+FastGithub.PacketIntercept.Dns.DnsInterceptor
+api.github.com->127.0.0.1
+
+2025-11-07T04:52:13.2188812+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://api.github.com/repos/likelovewant/ollama-for-amd/releases/:id responded 404 in 1149.4667 ms
+
+2025-11-07T05:03:31.4753982+08:00 [INF]
+FastGithub.PacketIntercept.Dns.DnsInterceptor
+update.code.visualstudio.com->127.0.0.1
+
+2025-11-07T05:03:31.7582773+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://update.code.visualstudio.com/api/update/win32-x64/stable/7d842fb85a0275a4a8e4d7e040d2625abbf7f084 responded 204 in 263.6806 ms
+
+2025-11-07T05:47:16.3147314+08:00 [INF]
+FastGithub.PacketIntercept.Dns.DnsInterceptor
+login.live.com->127.0.0.1
+
+2025-11-07T05:47:16.9918388+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://login.live.com/RST2.srf responded 200 in 606.1754 ms
+
+2025-11-07T05:47:21.4550567+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://login.live.com/RST2.srf responded 200 in 320.9146 ms
+
+2025-11-07T05:52:13.2613180+08:00 [INF]
+FastGithub.PacketIntercept.Dns.DnsInterceptor
+api.github.com->127.0.0.1
+
+2025-11-07T05:52:14.0116781+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://api.github.com/repos/likelovewant/ollama-for-amd/releases/:id responded 404 in 702.2979 ms
+
+2025-11-07T06:03:31.5016502+08:00 [INF]
+FastGithub.PacketIntercept.Dns.DnsInterceptor
+update.code.visualstudio.com->127.0.0.1
+
+2025-11-07T06:03:31.9731209+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://update.code.visualstudio.com/api/update/win32-x64/stable/7d842fb85a0275a4a8e4d7e040d2625abbf7f084 responded 204 in 452.0662 ms
+
+2025-11-07T06:33:46.0400951+08:00 [INF]
+FastGithub.PacketIntercept.Dns.DnsInterceptor
+github.com->127.0.0.1
+
+2025-11-07T06:33:46.7575693+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://github.com/KevinLiXyz/chatbot_webclient.git/info/refs responded 200 in 692.0578 ms
+
+2025-11-07T06:33:47.1961340+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://github.com/KevinLiXyz/chatbot_webclient.git/git-upload-pack responded 200 in 431.0197 ms
+
+2025-11-07T06:33:47.6424372+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://github.com/KevinLiXyz/chatbot_webclient.git/git-upload-pack responded 200 in 436.7616 ms
+
+2025-11-07T06:33:48.3805696+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://github.com/KevinLiXyz/chatbot_webclient.git/info/refs responded 200 in 351.7679 ms
+
+2025-11-07T06:33:48.8220304+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://github.com/KevinLiXyz/chatbot_webclient.git/git-upload-pack responded 200 in 432.5522 ms
+
+2025-11-07T06:33:49.5805575+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://github.com/KevinLiXyz/chatbot_webclient.git/info/refs responded 200 in 349.3139 ms
+
+2025-11-07T06:33:50.0382474+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://github.com/KevinLiXyz/chatbot_webclient.git/git-upload-pack responded 200 in 450.6598 ms
+
+2025-11-07T06:34:16.1932264+08:00 [INF]
+FastGithub.PacketIntercept.Dns.DnsInterceptor
+update.code.visualstudio.com->127.0.0.1
+
+2025-11-07T06:34:20.3152189+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://update.code.visualstudio.com/api/update/win32-x64/stable/7d842fb85a0275a4a8e4d7e040d2625abbf7f084 responded 204 in 434.3961 ms
+
+2025-11-07T06:34:20.9672508+08:00 [INF]
+FastGithub.PacketIntercept.Dns.DnsInterceptor
+marketplace.visualstudio.com->127.0.0.1
+
+2025-11-07T06:34:22.0201167+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+OPTIONS https://marketplace.visualstudio.com/_apis/public/gallery/vscode/003/autojs6-vscode-ext/latest responded 200 in 774.5163 ms
+
+2025-11-07T06:34:22.0301282+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+OPTIONS https://marketplace.visualstudio.com/_apis/public/gallery/vscode/donjayamanne/python-environment-manager/latest responded 200 in 783.795 ms
+
+2025-11-07T06:34:22.0331427+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+OPTIONS https://marketplace.visualstudio.com/_apis/public/gallery/vscode/710850609/auto-js-vscodeext-fixed/latest responded 200 in 786.1211 ms
+
+2025-11-07T06:34:22.0340980+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+OPTIONS https://marketplace.visualstudio.com/_apis/public/gallery/vscode/batisteo/vscode-django/latest responded 200 in 786.4251 ms
+
+2025-11-07T06:34:22.0373925+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+OPTIONS https://marketplace.visualstudio.com/_apis/public/gallery/vscode/mechatroner/rainbow-csv/latest responded 200 in 788.1095 ms
+
+2025-11-07T06:34:22.0391670+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+OPTIONS https://marketplace.visualstudio.com/_apis/public/gallery/vscode/donjayamanne/python-extension-pack/latest responded 200 in 790.833 ms
+
+2025-11-07T06:34:22.8456563+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+OPTIONS https://marketplace.visualstudio.com/_apis/public/gallery/vscode/github/copilot-chat/latest responded 200 in 1573.5844 ms
+
+2025-11-07T06:34:23.1790539+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+OPTIONS https://marketplace.visualstudio.com/_apis/public/gallery/vscode/ms-vscode-remote/remote-ssh-edit/latest responded 200 in 1904.2355 ms
+
+2025-11-07T06:34:23.6079990+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+OPTIONS https://marketplace.visualstudio.com/_apis/public/gallery/vscode/etmoffat/pip-packages/latest responded 200 in 2333.6603 ms
+
+2025-11-07T06:34:23.7352246+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+OPTIONS https://marketplace.visualstudio.com/_apis/public/gallery/vscode/github/copilot/latest responded 200 in 2461.8533 ms
+
+2025-11-07T06:34:24.1860949+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+OPTIONS https://marketplace.visualstudio.com/_apis/public/gallery/vscode/fougas/msys2/latest responded 200 in 2914.7012 ms
+
+2025-11-07T06:34:24.4876212+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+OPTIONS https://marketplace.visualstudio.com/_apis/public/gallery/vscode/ms-vscode-remote/remote-ssh/latest responded 200 in 3212.1075 ms
+
+2025-11-07T06:34:24.5972274+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+OPTIONS https://marketplace.visualstudio.com/_apis/public/gallery/vscode/wilinz/autoxjs-ext/latest responded 200 in 3290.0566 ms
+
+2025-11-07T06:34:24.7328077+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+OPTIONS https://marketplace.visualstudio.com/_apis/public/gallery/vscode/ms-python/debugpy/latest responded 200 in 3450.9512 ms
+
+2025-11-07T06:34:24.8709817+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+OPTIONS https://marketplace.visualstudio.com/_apis/public/gallery/vscode/ms-vscode-remote/remote-containers/latest responded 200 in 3591.9269 ms
+
+2025-11-07T06:34:24.8930939+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+OPTIONS https://marketplace.visualstudio.com/_apis/public/gallery/vscode/ms-python/vscode-python-envs/latest responded 200 in 3613.8322 ms
+
+2025-11-07T06:34:24.9228433+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+OPTIONS https://marketplace.visualstudio.com/_apis/public/gallery/vscode/ms-vscode/cpptools/latest responded 200 in 3630.4306 ms
+
+2025-11-07T06:34:24.9369831+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+OPTIONS https://marketplace.visualstudio.com/_apis/public/gallery/vscode/ms-vscode/remote-server/latest responded 200 in 3647.3151 ms
+
+2025-11-07T06:34:24.9510463+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+OPTIONS https://marketplace.visualstudio.com/_apis/public/gallery/vscode/ms-vscode/remote-explorer/latest responded 200 in 3660.673 ms
+
+2025-11-07T06:34:24.9657668+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+OPTIONS https://marketplace.visualstudio.com/_apis/public/gallery/vscode/meet-gandhi-aisera/chromadb-auto-installation/latest responded 200 in 3678.9008 ms
+
+2025-11-07T06:34:24.9739100+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+OPTIONS https://marketplace.visualstudio.com/_apis/public/gallery/vscode/njpwerner/autodocstring/latest responded 200 in 3685.0608 ms
+
+2025-11-07T06:34:25.1731252+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+OPTIONS https://marketplace.visualstudio.com/_apis/public/gallery/vscode/openai/chatgpt/latest responded 200 in 3869.3703 ms
+
+2025-11-07T06:34:25.1792857+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+OPTIONS https://marketplace.visualstudio.com/_apis/public/gallery/vscode/ms-vscode/cmake-tools/latest responded 200 in 3880.8915 ms
+
+2025-11-07T06:34:25.0075135+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+OPTIONS https://marketplace.visualstudio.com/_apis/public/gallery/vscode/ms-python/python/latest responded 200 in 3726.6694 ms
+
+2025-11-07T06:34:25.0219235+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+OPTIONS https://marketplace.visualstudio.com/_apis/public/gallery/vscode/ms-vscode-remote/remote-wsl/latest responded 200 in 3722.0972 ms
+
+2025-11-07T06:34:25.0474047+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+OPTIONS https://marketplace.visualstudio.com/_apis/public/gallery/vscode/the0807/uv-toolkit/latest responded 200 in 3746.5667 ms
+
+2025-11-07T06:34:25.0557442+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+OPTIONS https://marketplace.visualstudio.com/_apis/public/gallery/vscode/shd101wyy/markdown-preview-enhanced/latest responded 200 in 3752.9522 ms
+
+2025-11-07T06:34:25.0719449+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+OPTIONS https://marketplace.visualstudio.com/_apis/public/gallery/vscode/tencentcloud/tencent-cloud-vscode-toolkit/latest responded 200 in 3770.4915 ms
+
+2025-11-07T06:34:25.1007228+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+OPTIONS https://marketplace.visualstudio.com/_apis/public/gallery/vscode/ms-vscode-remote/vscode-remote-extensionpack/latest responded 200 in 3797.8684 ms
+
+2025-11-07T06:34:25.1045703+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+OPTIONS https://marketplace.visualstudio.com/_apis/public/gallery/vscode/petersteiner/pip-installer/latest responded 200 in 3800.8268 ms
+
+2025-11-07T06:34:25.1439494+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+OPTIONS https://marketplace.visualstudio.com/_apis/public/gallery/vscode/kevinrose/vsc-python-indent/latest responded 200 in 3845.0675 ms
+
+2025-11-07T06:34:24.9831031+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+OPTIONS https://marketplace.visualstudio.com/_apis/public/gallery/vscode/ms-vscode/powershell/latest responded 200 in 3691.9848 ms
+
+2025-11-07T06:34:24.9956015+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+OPTIONS https://marketplace.visualstudio.com/_apis/public/gallery/vscode/ms-python/vscode-pylance/latest responded 200 in 3715.6938 ms
+
+2025-11-07T06:34:25.1832594+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+OPTIONS https://marketplace.visualstudio.com/_apis/public/gallery/vscode/qwtel/sqlite-viewer/latest responded 200 in 3879.9105 ms
+
+2025-11-07T06:34:25.1964791+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+OPTIONS https://marketplace.visualstudio.com/_apis/public/gallery/vscode/redhat/java/latest responded 200 in 3893.1583 ms
+
+2025-11-07T06:34:25.2036428+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+OPTIONS https://marketplace.visualstudio.com/_apis/public/gallery/vscode/vscjava/vscode-java-debug/latest responded 200 in 3898.8203 ms
+
+2025-11-07T06:34:25.2219948+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+OPTIONS https://marketplace.visualstudio.com/_apis/public/gallery/vscode/vscjava/vscode-maven/latest responded 200 in 3917.7674 ms
+
+2025-11-07T06:34:25.2420781+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+OPTIONS https://marketplace.visualstudio.com/_apis/public/gallery/vscode/vscjava/vscode-java-pack/latest responded 200 in 3937.7717 ms
+
+2025-11-07T06:34:25.2513341+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+OPTIONS https://marketplace.visualstudio.com/_apis/public/gallery/vscode/vscjava/vscode-gradle/latest responded 200 in 3946.0984 ms
+
+2025-11-07T06:34:25.2639931+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+OPTIONS https://marketplace.visualstudio.com/_apis/public/gallery/vscode/vscjava/vscode-java-dependency/latest responded 200 in 3959.3303 ms
+
+2025-11-07T06:34:25.2727344+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+OPTIONS https://marketplace.visualstudio.com/_apis/public/gallery/vscode/visualstudioexptteam/intellicode-api-usage-examples/latest responded 200 in 3967.052 ms
+
+2025-11-07T06:34:25.2826646+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+OPTIONS https://marketplace.visualstudio.com/_apis/public/gallery/vscode/warm3snow/vscode-ollama/latest responded 200 in 3976.4924 ms
+
+2025-11-07T06:34:25.2896158+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+OPTIONS https://marketplace.visualstudio.com/_apis/public/gallery/vscode/tiaod/autojs-watch/latest responded 200 in 3983.4764 ms
+
+2025-11-07T06:34:25.2989587+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+OPTIONS https://marketplace.visualstudio.com/_apis/public/gallery/vscode/visualstudioexptteam/vscodeintellicode/latest responded 200 in 3993.3367 ms
+
+2025-11-07T06:34:25.3059399+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+OPTIONS https://marketplace.visualstudio.com/_apis/public/gallery/vscode/wholroyd/jinja/latest responded 200 in 3999.3047 ms
+
+2025-11-07T06:34:25.3515142+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+OPTIONS https://marketplace.visualstudio.com/_apis/public/gallery/vscode/yashu/autojs-clipboard/latest responded 200 in 4044.6613 ms
+
+2025-11-07T06:34:25.3596558+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+OPTIONS https://marketplace.visualstudio.com/_apis/public/gallery/vscode/slightc/pip-manager/latest responded 200 in 4057.379 ms
+
+2025-11-07T06:34:25.3838698+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://marketplace.visualstudio.com/_apis/public/gallery/vscode/github/copilot/latest responded 200 in 344.4664 ms
+
+2025-11-07T06:34:25.4585235+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://marketplace.visualstudio.com/_apis/public/gallery/vscode/003/autojs6-vscode-ext/latest responded 200 in 426.4897 ms
+
+2025-11-07T06:34:25.4751958+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://marketplace.visualstudio.com/_apis/public/gallery/vscode/batisteo/vscode-django/latest responded 200 in 438.7397 ms
+
+2025-11-07T06:34:25.4853102+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://marketplace.visualstudio.com/_apis/public/gallery/vscode/ms-vscode-remote/remote-ssh-edit/latest responded 200 in 446.8388 ms
+
+2025-11-07T06:34:25.4977075+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://marketplace.visualstudio.com/_apis/public/gallery/vscode/wilinz/autoxjs-ext/latest responded 200 in 457.0022 ms
+
+2025-11-07T06:34:25.5065357+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://marketplace.visualstudio.com/_apis/public/gallery/vscode/mechatroner/rainbow-csv/latest responded 200 in 469.292 ms
+
+2025-11-07T06:34:25.5205607+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://marketplace.visualstudio.com/_apis/public/gallery/vscode/github/copilot-chat/latest responded 200 in 481.7035 ms
+
+2025-11-07T06:34:25.5347766+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://marketplace.visualstudio.com/_apis/public/gallery/vscode/donjayamanne/python-extension-pack/latest responded 200 in 496.7688 ms
+
+2025-11-07T06:34:25.5477698+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://marketplace.visualstudio.com/_apis/public/gallery/vscode/donjayamanne/python-environment-manager/latest responded 200 in 512.3527 ms
+
+2025-11-07T06:34:25.5648441+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://marketplace.visualstudio.com/_apis/public/gallery/vscode/etmoffat/pip-packages/latest responded 200 in 525.4596 ms
+
+2025-11-07T06:34:25.5765302+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://marketplace.visualstudio.com/_apis/public/gallery/vscode/710850609/auto-js-vscodeext-fixed/latest responded 200 in 540.1114 ms
+
+2025-11-07T06:34:25.5886929+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://marketplace.visualstudio.com/_apis/public/gallery/vscode/vscjava/vscode-java-debug/latest responded 200 in 179.5992 ms
+
+2025-11-07T06:34:25.7749571+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://marketplace.visualstudio.com/_apis/public/gallery/vscode/tencentcloud/tencent-cloud-vscode-toolkit/latest responded 200 in 369.2449 ms
+
+2025-11-07T06:34:25.6648058+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://marketplace.visualstudio.com/_apis/public/gallery/vscode/ms-vscode-remote/remote-containers/latest responded 200 in 278.7653 ms
+
+2025-11-07T06:34:25.6674614+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://marketplace.visualstudio.com/_apis/public/gallery/vscode/ms-python/vscode-python-envs/latest responded 200 in 280.5684 ms
+
+2025-11-07T06:34:25.6723742+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://marketplace.visualstudio.com/_apis/public/gallery/vscode/vscjava/vscode-gradle/latest responded 200 in 79.131 ms
+
+2025-11-07T06:34:25.6853364+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://marketplace.visualstudio.com/_apis/public/gallery/vscode/ms-vscode/remote-explorer/latest responded 200 in 285.6474 ms
+
+2025-11-07T06:34:25.6959784+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://marketplace.visualstudio.com/_apis/public/gallery/vscode/ms-python/vscode-pylance/latest responded 200 in 287.3975 ms
+
+2025-11-07T06:34:25.7057262+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://marketplace.visualstudio.com/_apis/public/gallery/vscode/meet-gandhi-aisera/chromadb-auto-installation/latest responded 200 in 305.4494 ms
+
+2025-11-07T06:34:25.7235328+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://marketplace.visualstudio.com/_apis/public/gallery/vscode/njpwerner/autodocstring/latest responded 200 in 322.2001 ms
+
+2025-11-07T06:34:25.7327522+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://marketplace.visualstudio.com/_apis/public/gallery/vscode/kevinrose/vsc-python-indent/latest responded 200 in 325.3607 ms
+
+2025-11-07T06:34:25.7398401+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://marketplace.visualstudio.com/_apis/public/gallery/vscode/the0807/uv-toolkit/latest responded 200 in 335.6786 ms
+
+2025-11-07T06:34:25.7584516+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://marketplace.visualstudio.com/_apis/public/gallery/vscode/ms-vscode/remote-server/latest responded 200 in 359.4103 ms
+
+2025-11-07T06:34:25.5997461+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://marketplace.visualstudio.com/_apis/public/gallery/vscode/redhat/java/latest responded 200 in 190.8971 ms
+
+2025-11-07T06:34:25.7862686+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://marketplace.visualstudio.com/_apis/public/gallery/vscode/shd101wyy/markdown-preview-enhanced/latest responded 200 in 381.0499 ms
+
+2025-11-07T06:34:25.7966941+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://marketplace.visualstudio.com/_apis/public/gallery/vscode/ms-vscode/powershell/latest responded 200 in 388.7273 ms
+
+2025-11-07T06:34:25.8047202+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://marketplace.visualstudio.com/_apis/public/gallery/vscode/ms-vscode-remote/remote-ssh/latest responded 200 in 764.2236 ms
+
+2025-11-07T06:34:25.8191248+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://marketplace.visualstudio.com/_apis/public/gallery/vscode/fougas/msys2/latest responded 200 in 779.2781 ms
+
+2025-11-07T06:34:25.8318225+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://marketplace.visualstudio.com/_apis/public/gallery/vscode/openai/chatgpt/latest responded 200 in 429.8176 ms
+
+2025-11-07T06:34:25.8720878+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://marketplace.visualstudio.com/_apis/public/gallery/vscode/visualstudioexptteam/vscodeintellicode/latest responded 200 in 277.3636 ms
+
+2025-11-07T06:34:25.8721849+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://marketplace.visualstudio.com/_apis/public/gallery/vscode/tiaod/autojs-watch/latest responded 200 in 277.6742 ms
+
+2025-11-07T06:34:25.8721927+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://marketplace.visualstudio.com/_apis/public/gallery/vscode/slightc/pip-manager/latest responded 200 in 277.1567 ms
+
+2025-11-07T06:34:25.8833488+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://marketplace.visualstudio.com/_apis/public/gallery/vscode/wholroyd/jinja/latest responded 200 in 288.5021 ms
+
+2025-11-07T06:34:25.8971052+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://marketplace.visualstudio.com/_apis/public/gallery/vscode/vscjava/vscode-maven/latest responded 200 in 306.9596 ms
+
+2025-11-07T06:34:25.9063857+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://marketplace.visualstudio.com/_apis/public/gallery/vscode/warm3snow/vscode-ollama/latest responded 200 in 311.8772 ms
+
+2025-11-07T06:34:25.9223242+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://marketplace.visualstudio.com/_apis/public/gallery/vscode/visualstudioexptteam/intellicode-api-usage-examples/latest responded 200 in 328.1114 ms
+
+2025-11-07T06:34:25.9335799+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://marketplace.visualstudio.com/_apis/public/gallery/vscode/vscjava/vscode-java-pack/latest responded 200 in 341.2024 ms
+
+2025-11-07T06:34:25.9444380+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://marketplace.visualstudio.com/_apis/public/gallery/vscode/qwtel/sqlite-viewer/latest responded 200 in 535.9924 ms
+
+2025-11-07T06:34:25.9539524+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://marketplace.visualstudio.com/_apis/public/gallery/vscode/vscjava/vscode-java-dependency/latest responded 200 in 359.9751 ms
+
+2025-11-07T06:34:25.9624316+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://marketplace.visualstudio.com/_apis/public/gallery/vscode/ms-vscode/cpptools/latest responded 200 in 575.147 ms
+
+2025-11-07T06:34:26.0902573+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://marketplace.visualstudio.com/_apis/public/gallery/vscode/petersteiner/pip-installer/latest responded 200 in 683.3709 ms
+
+2025-11-07T06:34:26.1002421+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://marketplace.visualstudio.com/_apis/public/gallery/vscode/ms-vscode-remote/vscode-remote-extensionpack/latest responded 200 in 693.7284 ms
+
+2025-11-07T06:34:26.1019226+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://marketplace.visualstudio.com/_apis/public/gallery/vscode/ms-vscode-remote/remote-wsl/latest responded 200 in 698.444 ms
+
+2025-11-07T06:34:26.1385000+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://marketplace.visualstudio.com/_apis/public/gallery/vscode/ms-python/debugpy/latest responded 200 in 1097.1621 ms
+
+2025-11-07T06:34:26.1803518+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://marketplace.visualstudio.com/_apis/public/gallery/vscode/ms-vscode/cmake-tools/latest responded 200 in 777.9482 ms
+
+2025-11-07T06:34:26.3697409+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://marketplace.visualstudio.com/_apis/public/gallery/vscode/yashu/autojs-clipboard/latest responded 200 in 774.772 ms
+
+2025-11-07T06:34:26.6388597+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://marketplace.visualstudio.com/_apis/public/gallery/vscode/ms-python/python/latest responded 200 in 1235.9301 ms
+
+2025-11-07T06:34:47.5798525+08:00 [INF]
+FastGithub.PacketIntercept.Dns.DnsInterceptor
+api.github.com->127.0.0.1
+
+2025-11-07T06:34:48.7350325+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+OPTIONS https://api.github.com/copilot_internal/user responded 204 in 1105.4136 ms
+
+2025-11-07T06:34:49.1476067+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://api.github.com/copilot_internal/user responded 200 in 396.6659 ms
+
+2025-11-07T06:34:51.0034678+08:00 [INF]
+FastGithub.PacketIntercept.Dns.DnsInterceptor
+education.github.com->127.0.0.1
+
+2025-11-07T06:34:54.6415875+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://education.github.com/api/user responded 429 in 884.3199 ms
+
+2025-11-07T06:35:17.4189016+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://update.code.visualstudio.com/api/update/win32-x64/stable/7d842fb85a0275a4a8e4d7e040d2625abbf7f084 responded 204 in 130.6161 ms
+
+2025-11-07T06:35:32.8012713+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+OPTIONS https://api.github.com/copilot_internal/user responded 204 in 610.6223 ms
+
+2025-11-07T06:35:34.5073851+08:00 [INF]
+FastGithub.PacketIntercept.Dns.DnsInterceptor
+westus-0.in.applicationinsights.azure.com->127.0.0.1
+
+2025-11-07T06:35:34.9807576+08:00 [INF]
+FastGithub.PacketIntercept.Dns.DnsInterceptor
+westus-0.in.applicationinsights.azure.com->127.0.0.1
+
+2025-11-07T06:35:35.1921931+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://education.github.com/api/user responded 429 in 789.4646 ms
+
+2025-11-07T06:35:36.0404536+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://api.github.com/copilot_internal/user responded 200 in 846.785 ms
+
+2025-11-07T06:35:42.2082806+08:00 [INF]
+FastGithub.PacketIntercept.Dns.DnsInterceptor
+education.github.com->127.0.0.1
+
+2025-11-07T06:36:00.6541165+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://education.github.com/api/user responded 429 in 231.217 ms
+
+2025-11-07T06:36:00.6606160+08:00 [INF]
+FastGithub.PacketIntercept.Dns.DnsInterceptor
+copilot-telemetry.githubusercontent.com->127.0.0.1
+
+2025-11-07T06:36:02.4760110+08:00 [INF]
+FastGithub.PacketIntercept.Dns.DnsInterceptor
+copilot-telemetry.githubusercontent.com->127.0.0.1
+
+2025-11-07T06:36:04.0554739+08:00 [INF]
+FastGithub.PacketIntercept.Dns.DnsInterceptor
+api.github.com->127.0.0.1
+
+2025-11-07T06:36:04.5683017+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://education.github.com/api/user responded 429 in 206.6035 ms
+
+2025-11-07T06:36:04.6242097+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://api.github.com/copilot_internal/v2/token responded 200 in 517.1055 ms
+
+2025-11-07T06:36:04.8329039+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://api.github.com/embeddings/models responded 200 in 709.4408 ms
+
+2025-11-07T06:36:04.8840089+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+OPTIONS https://api.github.com/copilot_internal/user responded 204 in 580.8629 ms
+
+2025-11-07T06:36:06.1542552+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://api.github.com/copilot_internal/user responded 200 in 2045.5117 ms
+
+2025-11-07T06:36:09.7248646+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://api.github.com/copilot_internal/user responded 200 in 871.993 ms
+
+2025-11-07T06:36:20.2127772+08:00 [INF]
+FastGithub.PacketIntercept.Dns.DnsInterceptor
+api.github.com->127.0.0.1
+
+2025-11-07T06:36:21.0229948+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://api.github.com/copilot_internal/v2/token responded 200 in 498.1423 ms
+
+2025-11-07T06:36:21.1976959+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://westus-0.in.applicationinsights.azure.com/v2.1/track responded 200 in 819.6185 ms
+
+2025-11-07T06:36:21.1989870+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://westus-0.in.applicationinsights.azure.com/v2.1/track responded 200 in 839.7983 ms
+
+2025-11-07T06:36:21.2304442+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://copilot-telemetry.githubusercontent.com/telemetry responded 200 in 932.485 ms
+
+2025-11-07T06:36:21.2560985+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://copilot-telemetry.githubusercontent.com/telemetry responded 200 in 811.7011 ms
+
+2025-11-07T06:36:21.8316107+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+OPTIONS https://api.github.com/copilot_internal/user responded 204 in 308.4896 ms
+
+2025-11-07T06:36:21.9294769+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://api.github.com/copilot_internal/user responded 200 in 423.7251 ms
+
+2025-11-07T06:36:22.2773035+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://api.github.com/copilot_internal/user responded 200 in 416.7937 ms
+
+2025-11-07T06:36:22.4254763+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://api.github.com/user responded 200 in 833.9135 ms
+
+2025-11-07T06:36:41.6601369+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://github.com/KevinLiXyz/chatbot_webclient.git/info/refs responded 200 in 7838.4621 ms
+
+2025-11-07T06:36:42.1780722+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://github.com/KevinLiXyz/chatbot_webclient.git/git-upload-pack responded 200 in 403.3511 ms
+
+2025-11-07T06:39:43.9044798+08:00 [INF]
+FastGithub.PacketIntercept.Dns.DnsInterceptor
+github.com->127.0.0.1
+
+2025-11-07T06:39:43.9563032+08:00 [INF]
+FastGithub.PacketIntercept.Dns.DnsInterceptor
+github.com->127.0.0.1
+
+2025-11-07T06:39:44.6032800+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://github.com/KevinLiXyz/chatbot_webclient.git/info/refs responded 200 in 599.7006 ms
+
+2025-11-07T06:39:45.2752581+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://github.com/KevinLiXyz/chatbot_webclient.git/git-upload-pack responded 200 in 398.6166 ms
+
+2025-11-07T06:42:44.4065160+08:00 [INF]
+FastGithub.PacketIntercept.Dns.DnsInterceptor
+avatars.githubusercontent.com->127.0.0.1
+
+2025-11-07T06:42:45.5804637+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://avatars.githubusercontent.com/u/206678218 responded 304 in 1081.9694 ms
+
+2025-11-07T06:42:47.3269978+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://github.com/KevinLiXyz/chatbot_webclient.git/info/refs responded 200 in 688.5522 ms
+
+2025-11-07T06:42:47.7877615+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://github.com/KevinLiXyz/chatbot_webclient.git/git-upload-pack responded 200 in 444.851 ms
+
+2025-11-07T06:42:51.5079376+08:00 [INF]
+FastGithub.PacketIntercept.Dns.DnsInterceptor
+westus-0.in.applicationinsights.azure.com->127.0.0.1
+
+2025-11-07T06:42:51.6624499+08:00 [INF]
+FastGithub.PacketIntercept.Dns.DnsInterceptor
+api.github.com->127.0.0.1
+
+2025-11-07T06:42:51.6900242+08:00 [INF]
+FastGithub.PacketIntercept.Dns.DnsInterceptor
+api.github.com->127.0.0.1
+
+2025-11-07T06:42:52.4761333+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://westus-0.in.applicationinsights.azure.com/v2.1/track responded 200 in 818.4079 ms
+
+2025-11-07T06:42:52.4817651+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://westus-0.in.applicationinsights.azure.com/v2.1/track responded 200 in 811.4243 ms
+
+2025-11-07T06:42:52.5402406+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://api.github.com/copilot_internal/user responded 200 in 785.7038 ms
+
+2025-11-07T06:42:52.9567664+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://api.github.com/copilot_internal/v2/token responded 200 in 1202.7844 ms
+
+2025-11-07T06:42:53.2674269+08:00 [INF]
+FastGithub.PacketIntercept.Dns.DnsInterceptor
+copilot-telemetry.githubusercontent.com->127.0.0.1
+
+2025-11-07T06:42:53.9286213+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://westus-0.in.applicationinsights.azure.com/v2.1/track responded 200 in 367.9497 ms
+
+2025-11-07T06:42:53.9340547+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://westus-0.in.applicationinsights.azure.com/v2.1/track responded 200 in 366.2647 ms
+
+2025-11-07T06:42:54.0176134+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://api.github.com/repos/KevinLiXyz/chatbot_webclient responded 200 in 434.8487 ms
+
+2025-11-07T06:42:54.4522587+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://api.github.com/repos/KevinLiXyz/chatbot_webclient responded 200 in 853.0422 ms
+
+2025-11-07T06:42:54.5464920+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://copilot-telemetry.githubusercontent.com/telemetry responded 200 in 997.6764 ms
+
+2025-11-07T06:42:56.6686969+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://westus-0.in.applicationinsights.azure.com/v2.1/track responded 200 in 361.5295 ms
+
+2025-11-07T06:42:56.6796259+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://westus-0.in.applicationinsights.azure.com/v2.1/track responded 200 in 371.9522 ms
+
+2025-11-07T06:42:56.6947752+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://api.github.com/copilot_internal/user responded 200 in 375.4685 ms
+
+2025-11-07T06:42:56.8560061+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://api.github.com/copilot_internal/v2/token responded 200 in 537.3367 ms
+
+2025-11-07T06:42:58.3036407+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://westus-0.in.applicationinsights.azure.com/v2.1/track responded 200 in 360.1248 ms
+
+2025-11-07T06:42:58.3092190+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://westus-0.in.applicationinsights.azure.com/v2.1/track responded 200 in 358.3353 ms
+
+2025-11-07T06:42:58.3770262+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://copilot-telemetry.githubusercontent.com/telemetry responded 200 in 487.8904 ms
+
+2025-11-07T06:43:00.8057635+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://westus-0.in.applicationinsights.azure.com/v2.1/track responded 200 in 359.2824 ms
+
+2025-11-07T06:43:00.8472318+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://api.github.com/copilot_internal/user responded 200 in 424.7496 ms
+
+2025-11-07T06:43:00.9231688+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://westus-0.in.applicationinsights.azure.com/v2.1/track responded 200 in 482.2351 ms
+
+2025-11-07T06:43:00.9299078+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://api.github.com/copilot_internal/v2/token responded 200 in 508.078 ms
+
+2025-11-07T06:43:01.6562065+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://westus-0.in.applicationinsights.azure.com/v2.1/track responded 200 in 365.2798 ms
+
+2025-11-07T06:43:01.6600185+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://westus-0.in.applicationinsights.azure.com/v2.1/track responded 200 in 370.4316 ms
+
+2025-11-07T06:43:01.8035244+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://copilot-telemetry.githubusercontent.com/telemetry responded 200 in 515.5321 ms
+
+2025-11-07T06:43:03.5137132+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://api.github.com/copilot_internal/user responded 200 in 417.3714 ms
+
+2025-11-07T06:43:03.6427693+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://api.github.com/copilot_internal/v2/token responded 200 in 548.8323 ms
+
+2025-11-07T06:43:03.7103475+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://westus-0.in.applicationinsights.azure.com/v2.1/track responded 200 in 358.1415 ms
+
+2025-11-07T06:43:03.7153414+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://westus-0.in.applicationinsights.azure.com/v2.1/track responded 200 in 364.8251 ms
+
+2025-11-07T06:43:04.4285826+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://westus-0.in.applicationinsights.azure.com/v2.1/track responded 200 in 370.9504 ms
+
+2025-11-07T06:43:04.4337882+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://westus-0.in.applicationinsights.azure.com/v2.1/track responded 200 in 376.1236 ms
+
+2025-11-07T06:43:04.4646229+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://copilot-telemetry.githubusercontent.com/telemetry responded 200 in 467.5871 ms
+
+2025-11-07T06:43:24.3430064+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://westus-0.in.applicationinsights.azure.com/v2.1/track responded 200 in 366.0107 ms
+
+2025-11-07T06:43:24.3822721+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://westus-0.in.applicationinsights.azure.com/v2.1/track responded 200 in 355.7521 ms
+
+2025-11-07T06:43:24.4640911+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://api.github.com/copilot_internal/user responded 200 in 511.064 ms
+
+2025-11-07T06:43:24.4761139+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://api.github.com/copilot_internal/v2/token responded 200 in 523.8234 ms
+
+2025-11-07T06:43:42.1814124+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://westus-0.in.applicationinsights.azure.com/v2.1/track responded 200 in 366.7464 ms
+
+2025-11-07T06:43:42.1854827+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://westus-0.in.applicationinsights.azure.com/v2.1/track responded 200 in 368.7725 ms
+
+2025-11-07T06:43:42.3337757+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://copilot-telemetry.githubusercontent.com/telemetry responded 200 in 529.8802 ms
+
+2025-11-07T06:43:42.8326934+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://copilot-telemetry.githubusercontent.com/telemetry responded 200 in 1027.9816 ms
+
+2025-11-07T06:43:43.7721059+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://westus-0.in.applicationinsights.azure.com/v2.1/track responded 200 in 362.7053 ms
+
+2025-11-07T06:43:44.2509454+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://westus-0.in.applicationinsights.azure.com/v2.1/track responded 200 in 841.8059 ms
+
+2025-11-07T06:43:44.3987610+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://api.github.com/copilot_internal/user responded 200 in 579.9972 ms
+
+2025-11-07T06:43:45.2358730+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://api.github.com/copilot_internal/v2/token responded 200 in 1420.3861 ms
+
+2025-11-07T06:43:46.5281694+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://api.github.com/repos/KevinLiXyz/chatbot_webclient responded 200 in 422.3552 ms
+
+2025-11-07T06:43:46.5332336+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://api.github.com/repos/KevinLiXyz/chatbot_webclient responded 200 in 426.6114 ms
+
+2025-11-07T06:43:46.7756536+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://api.github.com/repos/KevinLiXyz/chatbot_webclient responded 200 in 667.1486 ms
+
+2025-11-07T06:43:46.8016901+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://api.github.com/repos/KevinLiXyz/chatbot_webclient responded 200 in 691.6983 ms
+
+2025-11-07T06:43:46.8017273+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://api.github.com/repos/KevinLiXyz/chatbot_webclient responded 200 in 691.9669 ms
+
+2025-11-07T06:43:46.8921268+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://api.github.com/repos/KevinLiXyz/chatbot_webclient responded 200 in 781.3874 ms
+
+2025-11-07T06:43:46.9132525+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://api.github.com/repos/KevinLiXyz/chatbot_webclient responded 200 in 802.6215 ms
+
+2025-11-07T06:43:47.2275676+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://api.github.com/repos/KevinLiXyz/chatbot_webclient responded 200 in 1118.4836 ms
+
+2025-11-07T06:43:47.5857112+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://westus-0.in.applicationinsights.azure.com/v2.1/track responded 200 in 357.9724 ms
+
+2025-11-07T06:43:47.5911018+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://westus-0.in.applicationinsights.azure.com/v2.1/track responded 200 in 364.8413 ms
+
+2025-11-07T06:43:47.6815657+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://api.github.com/repos/KevinLiXyz/chatbot_webclient responded 200 in 427.9989 ms
+
+2025-11-07T06:43:47.7448292+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://copilot-telemetry.githubusercontent.com/telemetry responded 200 in 528.8025 ms
+
+2025-11-07T06:43:48.0986842+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://api.github.com/repos/KevinLiXyz/chatbot_webclient responded 200 in 874.4333 ms
+
+2025-11-07T06:44:11.6483229+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://westus-0.in.applicationinsights.azure.com/v2.1/track responded 200 in 354.8733 ms
+
+2025-11-07T06:44:11.6542960+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://westus-0.in.applicationinsights.azure.com/v2.1/track responded 200 in 363.4031 ms
+
+2025-11-07T06:44:11.7163502+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://api.github.com/copilot_internal/user responded 200 in 419.6818 ms
+
+2025-11-07T06:44:11.8665347+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://api.github.com/copilot_internal/v2/token responded 200 in 570.2666 ms
+
+2025-11-07T06:44:12.7578959+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://westus-0.in.applicationinsights.azure.com/v2.1/track responded 200 in 362.5291 ms
+
+2025-11-07T06:44:12.7652426+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://westus-0.in.applicationinsights.azure.com/v2.1/track responded 200 in 370.7838 ms
+
+2025-11-07T06:44:12.8120726+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://api.github.com/repos/KevinLiXyz/chatbot_webclient responded 200 in 417.1964 ms
+
+2025-11-07T06:44:12.8501711+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://api.github.com/repos/KevinLiXyz/chatbot_webclient responded 200 in 462.7024 ms
+
+2025-11-07T06:44:12.9358659+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://copilot-telemetry.githubusercontent.com/telemetry responded 200 in 542.5651 ms
+
+2025-11-07T06:45:49.4673760+08:00 [INF]
+FastGithub.PacketIntercept.Dns.DnsInterceptor
+github.com->127.0.0.1
+
+2025-11-07T06:45:50.0813646+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://github.com/KevinLiXyz/chatbot_webclient.git/info/refs responded 200 in 592.6449 ms
+
+2025-11-07T06:45:50.4793049+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://github.com/KevinLiXyz/chatbot_webclient.git/git-upload-pack responded 200 in 386.5764 ms
+
+2025-11-07T06:46:32.5434723+08:00 [INF]
+FastGithub.PacketIntercept.Dns.DnsInterceptor
+login.live.com->127.0.0.1
+
+2025-11-07T06:46:32.5752006+08:00 [INF]
+FastGithub.PacketIntercept.Dns.DnsInterceptor
+login.live.com->127.0.0.1
+
+2025-11-07T06:46:33.8487162+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://login.live.com/RST2.srf responded 200 in 662.7715 ms
+
+2025-11-07T06:46:34.9557105+08:00 [INF]
+FastGithub.PacketIntercept.Dns.DnsInterceptor
+ocws.officeapps.live.com->127.0.0.1
+
+2025-11-07T06:47:21.6302949+08:00 [INF]
+FastGithub.PacketIntercept.Dns.DnsInterceptor
+api.github.com->127.0.0.1
+
+2025-11-07T06:47:22.4323604+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+OPTIONS https://api.github.com/copilot_internal/user responded 204 in 673.7832 ms
+
+2025-11-07T06:47:22.9046040+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://api.github.com/copilot_internal/user responded 200 in 447.4722 ms
+
+2025-11-07T06:48:52.3456589+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://github.com/KevinLiXyz/chatbot_webclient.git/info/refs responded 200 in 677.0045 ms
+
+2025-11-07T06:48:52.8170128+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://github.com/KevinLiXyz/chatbot_webclient.git/git-upload-pack responded 200 in 446.3749 ms
+
+2025-11-07T06:50:31.0451188+08:00 [INF]
+FastGithub.PacketIntercept.Dns.DnsInterceptor
+westus-0.in.applicationinsights.azure.com->127.0.0.1
+
+2025-11-07T06:50:31.8899104+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://westus-0.in.applicationinsights.azure.com/v2.1/track responded 200 in 822.2054 ms
+
+2025-11-07T06:51:19.3216450+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://westus-0.in.applicationinsights.azure.com/v2.1/track responded 200 in 364.4701 ms
+
+2025-11-07T06:51:19.6807993+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://westus-0.in.applicationinsights.azure.com/v2.1/track responded 200 in 723.316 ms
+
+2025-11-07T06:51:53.9409830+08:00 [INF]
+FastGithub.PacketIntercept.Dns.DnsInterceptor
+github.com->127.0.0.1
+
+2025-11-07T06:51:54.6709356+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://github.com/KevinLiXyz/chatbot_webclient.git/info/refs responded 200 in 675.9809 ms
+
+2025-11-07T06:51:55.1291380+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://github.com/KevinLiXyz/chatbot_webclient.git/git-upload-pack responded 200 in 435.0955 ms
+
+2025-11-07T06:52:14.1094169+08:00 [INF]
+FastGithub.PacketIntercept.Dns.DnsInterceptor
+api.github.com->127.0.0.1
+
+2025-11-07T06:52:14.8186900+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://api.github.com/repos/likelovewant/ollama-for-amd/releases/:id responded 404 in 606.0628 ms
+
+2025-11-07T06:54:56.9476075+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://github.com/KevinLiXyz/chatbot_webclient.git/info/refs responded 200 in 577.1219 ms
+
+2025-11-07T06:54:57.3666608+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://github.com/KevinLiXyz/chatbot_webclient.git/git-upload-pack responded 200 in 390.115 ms
+
+2025-11-07T06:57:51.1052217+08:00 [INF]
+FastGithub.PacketIntercept.Dns.DnsInterceptor
+westus-0.in.applicationinsights.azure.com->127.0.0.1
+
+2025-11-07T06:57:51.8547047+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://westus-0.in.applicationinsights.azure.com/v2.1/track responded 200 in 740.7615 ms
+
+2025-11-07T06:57:53.4675877+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://westus-0.in.applicationinsights.azure.com/v2.1/track responded 200 in 335.4822 ms
+
+2025-11-07T06:57:53.7929162+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://westus-0.in.applicationinsights.azure.com/v2.1/track responded 200 in 658.4763 ms
+
+2025-11-07T06:57:56.2625414+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://westus-0.in.applicationinsights.azure.com/v2.1/track responded 200 in 333.1064 ms
+
+2025-11-07T06:57:57.4658647+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://westus-0.in.applicationinsights.azure.com/v2.1/track responded 200 in 334.1472 ms
+
+2025-11-07T06:57:57.5134125+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://westus-0.in.applicationinsights.azure.com/v2.1/track responded 200 in 379.7952 ms
+
+2025-11-07T06:58:00.3413734+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://westus-0.in.applicationinsights.azure.com/v2.1/track responded 200 in 331.1947 ms
+
+2025-11-07T06:58:01.5806481+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://westus-0.in.applicationinsights.azure.com/v2.1/track responded 200 in 339.6669 ms
+
+2025-11-07T06:58:01.6092277+08:00 [INF]
+FastGithub.PacketIntercept.Dns.DnsInterceptor
+github.com->127.0.0.1
+
+2025-11-07T06:58:01.6606378+08:00 [INF]
+FastGithub.PacketIntercept.Dns.DnsInterceptor
+github.com->127.0.0.1
+
+2025-11-07T06:58:01.9524152+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://westus-0.in.applicationinsights.azure.com/v2.1/track responded 200 in 710.1937 ms
+
+2025-11-07T06:58:02.3739447+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://github.com/KevinLiXyz/chatbot_webclient.git/info/refs responded 200 in 686.4842 ms
+
+2025-11-07T06:58:02.9392901+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://github.com/KevinLiXyz/chatbot_webclient.git/git-upload-pack responded 200 in 440.104 ms
+
+2025-11-07T06:58:03.2041607+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://westus-0.in.applicationinsights.azure.com/v2.1/track responded 200 in 329.9651 ms
+
+2025-11-07T06:58:05.7627649+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://westus-0.in.applicationinsights.azure.com/v2.1/track responded 200 in 335.8746 ms
+
+2025-11-07T06:58:05.7664615+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://westus-0.in.applicationinsights.azure.com/v2.1/track responded 200 in 335.7425 ms
+
+2025-11-07T06:58:22.9873244+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://westus-0.in.applicationinsights.azure.com/v2.1/track responded 200 in 335.4944 ms
+
+2025-11-07T06:58:41.0038906+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://westus-0.in.applicationinsights.azure.com/v2.1/track responded 200 in 326.2902 ms
+
+2025-11-07T06:58:41.0180496+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://westus-0.in.applicationinsights.azure.com/v2.1/track responded 200 in 339.55 ms
+
+2025-11-07T06:58:42.5605026+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://westus-0.in.applicationinsights.azure.com/v2.1/track responded 200 in 331.8192 ms
+
+2025-11-07T06:58:47.3337125+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://westus-0.in.applicationinsights.azure.com/v2.1/track responded 200 in 322.6327 ms
+
+2025-11-07T06:58:47.3462045+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://westus-0.in.applicationinsights.azure.com/v2.1/track responded 200 in 334.6964 ms
+
+2025-11-07T06:59:20.6908280+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://westus-0.in.applicationinsights.azure.com/v2.1/track responded 200 in 332.0072 ms
+
+2025-11-07T06:59:20.6917031+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://westus-0.in.applicationinsights.azure.com/v2.1/track responded 200 in 333.7823 ms
+
+2025-11-07T06:59:20.8039581+08:00 [INF]
+FastGithub.PacketIntercept.Dns.DnsInterceptor
+marketplace.visualstudio.com->127.0.0.1
+
+2025-11-07T06:59:22.0640128+08:00 [INF]
+FastGithub.PacketIntercept.Dns.DnsInterceptor
+marketplace.visualstudio.com->127.0.0.1
+
+2025-11-07T06:59:22.6858553+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://marketplace.visualstudio.com/_apis/public/gallery/extensionquery responded 200 in 608.9166 ms
+
+2025-11-07T07:00:37.5844772+08:00 [INF]
+FastGithub.PacketIntercept.Dns.DnsInterceptor
+az700632.vo.msecnd.net->127.0.0.1
+
+2025-11-07T07:00:39.1860765+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://az700632.vo.msecnd.net/pub/RemoteSettings/RemoteSettings_Common_17.0.json responded 200 in 504.0336 ms
+
+2025-11-07T07:00:45.9666925+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://az700632.vo.msecnd.net/pub/RemoteSettings/RemoteSettings_Common_17.0.json responded 200 in 108.1071 ms
+
+2025-11-07T07:01:17.3571240+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://github.com/KevinLiXyz/chatbot_webclient.git/info/refs responded 200 in 10711.9351 ms
+
+2025-11-07T07:01:17.7494140+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://github.com/KevinLiXyz/chatbot_webclient.git/git-upload-pack responded 200 in 363.5833 ms
+
+2025-11-07T07:02:30.5350517+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://az700632.vo.msecnd.net/pub/FlightsData/DisabledFlights.json responded 200 in 339.5517 ms
+
+2025-11-07T07:02:30.5460170+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://az700632.vo.msecnd.net/pub/FlightsData/ShippedFlights.json responded 200 in 352.2466 ms
+
+2025-11-07T07:02:31.2179049+08:00 [INF]
+FastGithub.PacketIntercept.Dns.DnsInterceptor
+az667904.vo.msecnd.net->127.0.0.1
+
+2025-11-07T07:02:35.3407858+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://az700632.vo.msecnd.net/pub/RemoteSettings/Default.json responded 404 in 1244.4888 ms
+
+2025-11-07T07:02:40.2252039+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://az667904.vo.msecnd.net/pub/Dev14/v2/dyntelconfig.json responded 200 in 322.3516 ms
+
+2025-11-07T07:02:44.0100129+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://az667904.vo.msecnd.net/pub/Dev14/v2/dyntelconfig.json responded 200 in 71.2604 ms
+
+2025-11-07T07:02:45.0727394+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://az700632.vo.msecnd.net/pub/FlightsData/DisabledFlights.json responded 200 in 92.302 ms
+
+2025-11-07T07:02:45.2318415+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://az700632.vo.msecnd.net/pub/FlightsData/ShippedFlights.json responded 200 in 76.1708 ms
+
+2025-11-07T07:02:45.3663708+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://az667904.vo.msecnd.net/pub/Dev14/v2/dyntelconfig.json responded 200 in 71.5442 ms
+
+2025-11-07T07:02:56.7743976+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://az667904.vo.msecnd.net/pub/Dev14/v2/dyntelconfig.json responded 200 in 332.5903 ms
+
+2025-11-07T07:03:05.0834933+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://az667904.vo.msecnd.net/pub/Dev14/v2/dyntelconfig.json responded 200 in 90.5545 ms
+
+2025-11-07T07:03:16.4568943+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://az667904.vo.msecnd.net/pub/Dev14/v2/dyntelconfig.json responded 200 in 83.7867 ms
+
+2025-11-07T07:03:20.5162581+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://az667904.vo.msecnd.net/pub/Dev14/v2/dyntelconfig.json responded 200 in 81.7498 ms
+
+2025-11-07T07:03:23.5856492+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://az667904.vo.msecnd.net/pub/Dev14/v2/dyntelconfig.json responded 200 in 80.5613 ms
+
+2025-11-07T07:03:23.6733003+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://az667904.vo.msecnd.net/pub/Dev14/v2/dyntelconfig.json responded 200 in 167.3582 ms
+
+2025-11-07T07:03:24.2707962+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://az667904.vo.msecnd.net/pub/Dev14/v2/dyntelconfig.json responded 200 in 85.4596 ms
+
+2025-11-07T07:03:26.8689241+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://az667904.vo.msecnd.net/pub/Dev14/v2/dyntelconfig.json responded 200 in 82.8961 ms
+
+2025-11-07T07:03:28.2182599+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://az667904.vo.msecnd.net/pub/Dev14/v2/dyntelconfig.json responded 200 in 82.929 ms
+
+2025-11-07T07:03:29.7853519+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://az667904.vo.msecnd.net/pub/Dev14/v2/dyntelconfig.json responded 200 in 83.5076 ms
+
+2025-11-07T07:03:31.3444952+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://az667904.vo.msecnd.net/pub/Default/v2/dyntelconfig.json responded 200 in 81.818 ms
+
+2025-11-07T07:03:31.8103124+08:00 [INF]
+FastGithub.PacketIntercept.Dns.DnsInterceptor
+update.code.visualstudio.com->127.0.0.1
+
+2025-11-07T07:03:34.1927218+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://az667904.vo.msecnd.net/pub/Dev14/v2/dyntelconfig.json responded 200 in 82.3195 ms
+
+2025-11-07T07:03:40.9267746+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://az667904.vo.msecnd.net/pub/Default/v2/dyntelconfig.json responded 200 in 80.4491 ms
+
+2025-11-07T07:03:42.6199324+08:00 [INF]
+FastGithub.PacketIntercept.Dns.DnsInterceptor
+update.code.visualstudio.com->127.0.0.1
+
+2025-11-07T07:03:46.6431563+08:00 [INF]
+FastGithub.PacketIntercept.Dns.DnsInterceptor
+update.code.visualstudio.com->127.0.0.1
+
+2025-11-07T07:03:47.2013971+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://update.code.visualstudio.com/api/update/win32-x64/stable/7d842fb85a0275a4a8e4d7e040d2625abbf7f084 responded 204 in 481.4348 ms
+
+2025-11-07T07:04:07.9662989+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://az667904.vo.msecnd.net/pub/Dev14/v2/dyntelconfig.json responded 200 in 89.382 ms
+
+2025-11-07T07:04:19.8635396+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://az667904.vo.msecnd.net/pub/Default/v2/dyntelconfig.json responded 200 in 80.8087 ms
+
+2025-11-07T07:04:19.9185813+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://az667904.vo.msecnd.net/pub/Default/v2/dyntelconfig.json responded 200 in 83.3431 ms
+
+2025-11-07T07:04:21.3021767+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://az667904.vo.msecnd.net/pub/Dev14/v2/dyntelconfig.json responded 200 in 88.4315 ms
+
+2025-11-07T07:04:21.3640082+08:00 [INF]
+FastGithub.PacketIntercept.Dns.DnsInterceptor
+github.com->127.0.0.1
+
+2025-11-07T07:04:21.7972875+08:00 [INF]
+FastGithub.PacketIntercept.Dns.DnsInterceptor
+github.com->127.0.0.1
+
+2025-11-07T07:04:22.4506400+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://github.com/KevinLiXyz/chatbot_webclient.git/info/refs responded 200 in 624.2673 ms
+
+2025-11-07T07:04:22.8970092+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://github.com/KevinLiXyz/chatbot_webclient.git/git-upload-pack responded 200 in 405.2002 ms
+
+2025-11-07T07:04:50.0908777+08:00 [INF]
+FastGithub.PacketIntercept.Dns.DnsInterceptor
+westus-0.in.applicationinsights.azure.com->127.0.0.1
+
+2025-11-07T07:04:50.4750714+08:00 [INF]
+FastGithub.PacketIntercept.Dns.DnsInterceptor
+api.github.com->127.0.0.1
+
+2025-11-07T07:04:51.2240486+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://westus-0.in.applicationinsights.azure.com/v2.1/track responded 200 in 810.6974 ms
+
+2025-11-07T07:04:51.2240486+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://westus-0.in.applicationinsights.azure.com/v2.1/track responded 200 in 811.8109 ms
+
+2025-11-07T07:04:51.3522144+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://api.github.com/copilot_internal/v2/token responded 200 in 782.0231 ms
+
+2025-11-07T07:04:51.7839502+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://api.github.com/copilot_internal/user responded 200 in 1205.5986 ms
+
+2025-11-07T07:04:52.5191599+08:00 [INF]
+FastGithub.PacketIntercept.Dns.DnsInterceptor
+copilot-telemetry.githubusercontent.com->127.0.0.1
+
+2025-11-07T07:04:52.8534884+08:00 [INF]
+FastGithub.PacketIntercept.Dns.DnsInterceptor
+copilot-telemetry.githubusercontent.com->127.0.0.1
+
+2025-11-07T07:04:53.4357856+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://api.github.com/repos/KevinLiXyz/chatbot_webclient responded 200 in 392.1304 ms
+
+2025-11-07T07:04:53.4561086+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://api.github.com/repos/KevinLiXyz/chatbot_webclient responded 200 in 412.9117 ms
+
+2025-11-07T07:04:53.6620564+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://westus-0.in.applicationinsights.azure.com/v2.1/track responded 200 in 366.7748 ms
+
+2025-11-07T07:04:53.8734536+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://westus-0.in.applicationinsights.azure.com/v2.1/track responded 200 in 395.6975 ms
+
+2025-11-07T07:04:54.7415389+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://copilot-telemetry.githubusercontent.com/telemetry responded 200 in 1262.2992 ms
+
+2025-11-07T07:05:38.1253866+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://az667904.vo.msecnd.net/pub/Dev14/v2/dyntelconfig.json responded 200 in 308.729 ms
+
+2025-11-07T07:05:41.4686229+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://az667904.vo.msecnd.net/pub/Dev14/v2/dyntelconfig.json responded 200 in 79.1843 ms
+
+2025-11-07T07:07:40.9450286+08:00 [INF]
+FastGithub.PacketIntercept.Dns.DnsInterceptor
+login.live.com->127.0.0.1
+
+2025-11-07T07:07:41.5795678+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://login.live.com/RST2.srf responded 200 in 503.975 ms
+
+2025-11-07T07:08:16.0491018+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://login.live.com/RST2.srf responded 200 in 276.1525 ms
+
+2025-11-07T07:10:34.9390042+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://login.live.com/RST2.srf responded 200 in 674.0338 ms
+
+2025-11-07T07:10:35.6792032+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://login.live.com/RST2.srf responded 200 in 325.5141 ms
+
+2025-11-07T07:10:36.2826545+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://login.live.com/RST2.srf responded 200 in 278.1432 ms
+
+2025-11-07T07:11:49.7073178+08:00 [INF]
+FastGithub.PacketIntercept.Dns.DnsInterceptor
+github.com->127.0.0.1
+
+2025-11-07T07:11:50.4272446+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+GET https://github.com/KevinLiXyz/chatbot_webclient.git/info/refs responded 200 in 628.7571 ms
+
+2025-11-07T07:11:50.9298326+08:00 [INF]
+FastGithub.HttpServer.RequestLoggingMiddleware
+POST https://github.com/KevinLiXyz/chatbot_webclient.git/git-upload-pack responded 200 in 401.7845 ms
+
+2025-11-07T07:12:31.4182755+08:00 [INF]
+FastGithub.AppHostedService
+正在主动关闭，因为父进程已退出
+
